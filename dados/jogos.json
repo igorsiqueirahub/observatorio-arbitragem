@@ -1,0 +1,9586 @@
+{
+"gerado": "2026-12-15",
+"troca": "2026-06-09",
+"jogos": [
+{
+"id": "831894",
+"rodada": 1,
+"data": "2026-01-28",
+"mandante": "Atlético Mineiro",
+"visitante": "Palmeiras",
+"gm": "2",
+"gv": "2",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-01-29",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-atletico-mineiro-mg-x-palmeiras-sp-1-rodada-do-brasileirao-serie-a-2026-28012026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão factual de impedimento o árbitro invalida o gol",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831898",
+"rodada": 1,
+"data": "2026-01-28",
+"mandante": "Chapecoense",
+"visitante": "Santos",
+"gm": "4",
+"gv": "2",
+"arbitro": {
+"id": "14596",
+"nome": "Savio Pereira Sampaio",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831892",
+"rodada": 1,
+"data": "2026-01-28",
+"mandante": "Corinthians",
+"visitante": "Bahia",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831896",
+"rodada": 1,
+"data": "2026-01-28",
+"mandante": "Coritiba",
+"visitante": "Red Bull Bragantino",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "16354",
+"nome": "Paulo Cesar Zanovelli da Silva",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "962",
+"nome": "Diego Pombo Lopez",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-01-29",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-coritiba-pr-x-red-bull-bragantino-sp-1-rodada-do-brasileirao-serie-a-2026-28012026",
+"lances": [
+{
+"situacao": "Revisão de cartão vermelho",
+"decisao": "Após revisão o árbitro retira o cartão amarelo e aplica o cartão vermelho",
+"veredito": "sem"
+},
+{
+"situacao": "Revisão de cartão vermelho",
+"decisao": "Após revisão o árbitro retira o cartão vermelho e aplica o cartão amarelo",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831889",
+"rodada": 1,
+"data": "2026-01-28",
+"mandante": "Fluminense",
+"visitante": "Grêmio",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831895",
+"rodada": 1,
+"data": "2026-01-28",
+"mandante": "Internacional",
+"visitante": "Athletico Paranaense",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "1100",
+"nome": "Flavio Rodrigues de Souza",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-01-29",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-internacional-rs-x-athletico-paranaense-pr-1-rodada-do-brasileirao-serie-a-2026-28012026",
+"lances": [
+{
+"situacao": "Erro de identidade em apresentação de cartão amarelo",
+"decisao": "Após revisão factual o árbitro retira o cartão amarelo do jogador equivocado e apresenta ao infrator",
+"veredito": "sem"
+},
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão o árbitro anula o gol por mão de imediatez",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831891",
+"rodada": 1,
+"data": "2026-01-28",
+"mandante": "São Paulo",
+"visitante": "Flamengo",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-01-29",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-sao-paulo-sp-x-flamengo-rj-1-rodada-do-brasileirao-serie-a-2026-28012026",
+"lances": [
+{
+"situacao": "Ação de área penal",
+"decisao": "Após checagem a decisão de campo é mantida",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831897",
+"rodada": 1,
+"data": "2026-01-28",
+"mandante": "Vitória",
+"visitante": "Remo",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "883",
+"nome": "Rodrigo Nunes de Sa",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-01-29",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-vitoria-ba-x-remo-pa-1-rodada-do-brasileirao-serie-a-2026-28012026",
+"lances": [
+{
+"situacao": "Ação de área penal",
+"decisao": "Após revisão o árbitro marca um Tiro Livre Direto",
+"veredito": "sem"
+},
+{
+"situacao": "Ação de área penal",
+"decisao": "Após revisão o árbitro cancela o tiro penal",
+"veredito": "sem"
+},
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão factual de impedimento o árbitro invalida o gol",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831890",
+"rodada": 1,
+"data": "2026-01-29",
+"mandante": "Botafogo",
+"visitante": "Cruzeiro",
+"gm": "4",
+"gv": "0",
+"arbitro": {
+"id": "19842",
+"nome": "Matheus Delgado Candançan",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "542",
+"nome": "Rodrigo Guarizo Ferreira do Amaral",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831893",
+"rodada": 1,
+"data": "2026-01-29",
+"mandante": "Mirassol",
+"visitante": "Vasco da Gama",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831899",
+"rodada": 2,
+"data": "2026-02-04",
+"mandante": "Flamengo",
+"visitante": "Internacional",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831905",
+"rodada": 2,
+"data": "2026-02-04",
+"mandante": "Grêmio",
+"visitante": "Botafogo",
+"gm": "5",
+"gv": "3",
+"arbitro": {
+"id": "16164",
+"nome": "Felipe Fernandes de Lima",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1176",
+"nome": "Thiago Duarte Peixoto",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831902",
+"rodada": 2,
+"data": "2026-02-04",
+"mandante": "Palmeiras",
+"visitante": "Vitória",
+"gm": "5",
+"gv": "1",
+"arbitro": {
+"id": "14596",
+"nome": "Savio Pereira Sampaio",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831903",
+"rodada": 2,
+"data": "2026-02-04",
+"mandante": "Red Bull Bragantino",
+"visitante": "Atlético Mineiro",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "14651",
+"nome": "Lucas Paulo Torezin",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831908",
+"rodada": 2,
+"data": "2026-02-04",
+"mandante": "Remo",
+"visitante": "Mirassol",
+"gm": "2",
+"gv": "2",
+"arbitro": {
+"id": "19456",
+"nome": "Alex Gomes Stefano",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "962",
+"nome": "Diego Pombo Lopez",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831901",
+"rodada": 2,
+"data": "2026-02-04",
+"mandante": "Santos",
+"visitante": "São Paulo",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "883",
+"nome": "Rodrigo Nunes de Sa",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831907",
+"rodada": 2,
+"data": "2026-02-05",
+"mandante": "Bahia",
+"visitante": "Fluminense",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "19842",
+"nome": "Matheus Delgado Candançan",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "542",
+"nome": "Rodrigo Guarizo Ferreira do Amaral",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-02-06",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-bahia-ba-x-fluminense-rj-2-rodada-do-brasileirao-serie-a-2026-05022026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "Após revisão o árbitro aplica o cartão vermelho",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831904",
+"rodada": 2,
+"data": "2026-02-05",
+"mandante": "Cruzeiro",
+"visitante": "Coritiba",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1039",
+"nome": "Gilberto Rodrigues Castro Junior",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831900",
+"rodada": 2,
+"data": "2026-02-05",
+"mandante": "Vasco da Gama",
+"visitante": "Chapecoense",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "984",
+"nome": "Emerson de Almeida Ferreira",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831906",
+"rodada": 2,
+"data": "2026-02-19",
+"mandante": "Athletico Paranaense",
+"visitante": "Corinthians",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831917",
+"rodada": 3,
+"data": "2026-02-10",
+"mandante": "Vitória",
+"visitante": "Flamengo",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14695",
+"nome": "Daiane Muniz",
+"cat": "FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831914",
+"rodada": 3,
+"data": "2026-02-11",
+"mandante": "Atlético Mineiro",
+"visitante": "Remo",
+"gm": "3",
+"gv": "3",
+"arbitro": {
+"id": "19842",
+"nome": "Matheus Delgado Candançan",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "542",
+"nome": "Rodrigo Guarizo Ferreira do Amaral",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-02-12",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-atletico-mineiro-mg-x-remo-pa-3-rodada-do-brasileirao-serie-a-2026-11022026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão o árbitro anula o gol por infração de mão em APP",
+"veredito": "sem"
+},
+{
+"situacao": "Checagem de gol",
+"decisao": "Após checagem a decisão de campo é mantida",
+"veredito": "sem"
+},
+{
+"situacao": "Checagem de gol",
+"decisao": "Após checagem a decisão de campo é mantida",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831918",
+"rodada": 3,
+"data": "2026-02-11",
+"mandante": "Chapecoense",
+"visitante": "Coritiba",
+"gm": "3",
+"gv": "3",
+"arbitro": {
+"id": "885",
+"nome": "Wagner do Nascimento Magalhaes",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "1173",
+"nome": "Jose Claudio Rocha Filho",
+"cat": "VAR-MASTER"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831913",
+"rodada": 3,
+"data": "2026-02-11",
+"mandante": "Mirassol",
+"visitante": "Cruzeiro",
+"gm": "2",
+"gv": "2",
+"arbitro": {
+"id": "1181",
+"nome": "Braulio da Silva Machado",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-02-12",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-mirassol-sp-x-cruzeiro-mg-3-rodada-do-brasileirao-serie-a-2026-11022026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão factual o árbitro valida o gol",
+"veredito": "sem"
+},
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão factual de impedimento o árbitro invalida o gol",
+"veredito": "sem"
+},
+{
+"situacao": "Ação de área penal",
+"decisao": "Após revisão o árbitro marca um penal",
+"veredito": "sem"
+},
+{
+"situacao": "Revisão de possível cartão vermelho",
+"decisao": "Após revisão o árbitro retira o cartão amarelo e aplica o cartão vermelho",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831911",
+"rodada": 3,
+"data": "2026-02-11",
+"mandante": "São Paulo",
+"visitante": "Grêmio",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "14596",
+"nome": "Savio Pereira Sampaio",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-02-12",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-sao-paulo-sp-x-gremio-rs-3-rodada-do-brasileirao-serie-a-2026-11022026",
+"lances": [
+{
+"situacao": "Revisão de cartão vermelho",
+"decisao": "Após revisão o árbitro mantém a decisão de campo.",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831910",
+"rodada": 3,
+"data": "2026-02-11",
+"mandante": "Vasco da Gama",
+"visitante": "Bahia",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "16354",
+"nome": "Paulo Cesar Zanovelli da Silva",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831916",
+"rodada": 3,
+"data": "2026-02-12",
+"mandante": "Athletico Paranaense",
+"visitante": "Santos",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-02-13",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-athletico-paranaense-pr-x-santos-sp-3-rodada-do-brasileirao-serie-a-2026-12022026",
+"lances": [
+{
+"situacao": "Ação de área penal",
+"decisao": "Após revisão o árbitro marca um penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831912",
+"rodada": 3,
+"data": "2026-02-12",
+"mandante": "Corinthians",
+"visitante": "Red Bull Bragantino",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "16164",
+"nome": "Felipe Fernandes de Lima",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "2395",
+"nome": "Rafael Traci",
+"cat": "MASTER"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831909",
+"rodada": 3,
+"data": "2026-02-12",
+"mandante": "Fluminense",
+"visitante": "Botafogo",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-02-13",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-fluminense-rj-x-botafogo-rj-3-rodada-do-brasileirao-serie-a-2026-12022026",
+"lances": [
+{
+"situacao": "",
+"decisao": "",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831915",
+"rodada": 3,
+"data": "2026-02-12",
+"mandante": "Internacional",
+"visitante": "Palmeiras",
+"gm": "1",
+"gv": "3",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831926",
+"rodada": 4,
+"data": "2026-02-25",
+"mandante": "Coritiba",
+"visitante": "São Paulo",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-02-26",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-coritiba-pr-x-sao-paulo-sp-4-rodada-do-brasileirao-serie-a-2026-25022026",
+"lances": [
+{
+"situacao": "Ação de área penal",
+"decisao": "Após revisão o árbitro marca um penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831924",
+"rodada": 4,
+"data": "2026-02-25",
+"mandante": "Cruzeiro",
+"visitante": "Corinthians",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-02-26",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-cruzeiro-mg-x-corinthians-sp-4-rodada-do-brasileirao-serie-a-2026-25022026-2",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão factual de impedimento o árbitro invalida o gol",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831925",
+"rodada": 4,
+"data": "2026-02-25",
+"mandante": "Grêmio",
+"visitante": "Atlético Mineiro",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1173",
+"nome": "Jose Claudio Rocha Filho",
+"cat": "VAR-MASTER"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-02-26",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-gremio-rs-x-atletico-mineiro-mg-4-rodada-do-brasileirao-serie-a-2026-25022026",
+"lances": [
+{
+"situacao": "Revisão de possível cartão vermelho",
+"decisao": "Após revisão o árbitro retira o cartão amarelo e aplica o cartão vermelho",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831922",
+"rodada": 4,
+"data": "2026-02-25",
+"mandante": "Palmeiras",
+"visitante": "Fluminense",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "16164",
+"nome": "Felipe Fernandes de Lima",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "2395",
+"nome": "Rafael Traci",
+"cat": "MASTER"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831923",
+"rodada": 4,
+"data": "2026-02-25",
+"mandante": "Red Bull Bragantino",
+"visitante": "Athletico Paranaense",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "885",
+"nome": "Wagner do Nascimento Magalhaes",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831928",
+"rodada": 4,
+"data": "2026-02-25",
+"mandante": "Remo",
+"visitante": "Internacional",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1176",
+"nome": "Thiago Duarte Peixoto",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831921",
+"rodada": 4,
+"data": "2026-02-26",
+"mandante": "Santos",
+"visitante": "Vasco da Gama",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831927",
+"rodada": 4,
+"data": "2026-07-17",
+"mandante": "Bahia",
+"visitante": "Chapecoense",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "16354",
+"nome": "Paulo Cesar Zanovelli da Silva",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1173",
+"nome": "Jose Claudio Rocha Filho",
+"cat": "VAR-MASTER"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-07-18",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-bahia-ba-x-chapecoense-sc-4-rodada-do-brasileirao-serie-a-2026-17072026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "Após revisão o árbitro marca um penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831920",
+"rodada": 4,
+"data": "2026-07-23",
+"mandante": "Botafogo",
+"visitante": "Vitória",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "14984",
+"nome": "Jonathan Benkenstein Pinheiro",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "14695",
+"nome": "Daiane Muniz",
+"cat": "FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "831919",
+"rodada": 4,
+"data": "2026-09-02",
+"mandante": "Flamengo",
+"visitante": "Mirassol",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "831933",
+"rodada": 5,
+"data": "2026-03-10",
+"mandante": "Mirassol",
+"visitante": "Santos",
+"gm": "2",
+"gv": "2",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14960",
+"nome": "Ilbert Estevam da Silva",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-03-11",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-m-irassol-sp-x-santos-sp-5-rodada-do-brasileirao-serie-a-2026-10032026",
+"lances": [
+{
+"situacao": "Ação de área penal",
+"decisao": "Após revisão o árbitro marca um penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831934",
+"rodada": 5,
+"data": "2026-03-11",
+"mandante": "Atlético Mineiro",
+"visitante": "Internacional",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831937",
+"rodada": 5,
+"data": "2026-03-11",
+"mandante": "Bahia",
+"visitante": "Vitória",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-03-12",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-bahia-ba-x-vitoria-ba-5-rodada-do-brasileirao-serie-a-2026-11032026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão factual por invasão de área em cobrança de penal o árbitro invalida o gol",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831932",
+"rodada": 5,
+"data": "2026-03-11",
+"mandante": "Corinthians",
+"visitante": "Coritiba",
+"gm": "0",
+"gv": "2",
+"arbitro": {
+"id": "16354",
+"nome": "Paulo Cesar Zanovelli da Silva",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831929",
+"rodada": 5,
+"data": "2026-03-11",
+"mandante": "Flamengo",
+"visitante": "Cruzeiro",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "1100",
+"nome": "Flavio Rodrigues de Souza",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-03-12",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-flamengo-rj-x-cruzeiro-mg-5-rodada-do-brasileirao-serie-a-2026-11032026",
+"lances": [
+{
+"situacao": "Revisão de cartão vermelho",
+"decisao": "Após revisão o árbitro retira o cartão vermelho.",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831935",
+"rodada": 5,
+"data": "2026-03-12",
+"mandante": "Grêmio",
+"visitante": "Red Bull Bragantino",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "883",
+"nome": "Rodrigo Nunes de Sa",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-03-13",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-gremio-rs-x-red-bull-bragantino-sp-5-rodada-do-brasileirao-serie-a-2026-12032026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão factual de impedimento o árbitro invalida o gol",
+"veredito": "sem"
+},
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão factual de impedimento o árbitro valida o gol",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831938",
+"rodada": 5,
+"data": "2026-03-12",
+"mandante": "Remo",
+"visitante": "Fluminense",
+"gm": "0",
+"gv": "2",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1173",
+"nome": "Jose Claudio Rocha Filho",
+"cat": "VAR-MASTER"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831931",
+"rodada": 5,
+"data": "2026-03-12",
+"mandante": "São Paulo",
+"visitante": "Chapecoense",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "20746",
+"nome": "Lucas Casagrande",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831930",
+"rodada": 5,
+"data": "2026-03-12",
+"mandante": "Vasco da Gama",
+"visitante": "Palmeiras",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "14596",
+"nome": "Savio Pereira Sampaio",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "962",
+"nome": "Diego Pombo Lopez",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831936",
+"rodada": 5,
+"data": "2026-03-29",
+"mandante": "Athletico Paranaense",
+"visitante": "Botafogo",
+"gm": "4",
+"gv": "1",
+"arbitro": {
+"id": "16354",
+"nome": "Paulo Cesar Zanovelli da Silva",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831940",
+"rodada": 6,
+"data": "2026-03-14",
+"mandante": "Botafogo",
+"visitante": "Flamengo",
+"gm": "0",
+"gv": "3",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-03-15",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-botafogo-rj-x-flamengo-rj-6-rodada-do-brasileirao-serie-a-2026-14032026",
+"lances": [
+{
+"situacao": "Revisão de cartão vermelho",
+"decisao": "Após revisão o árbitro aplica o cartão vermelho.",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831947",
+"rodada": 6,
+"data": "2026-03-14",
+"mandante": "Vitória",
+"visitante": "Atlético Mineiro",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "19463",
+"nome": "Joao Vitor Gobi",
+"cat": "AB"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831946",
+"rodada": 6,
+"data": "2026-03-15",
+"mandante": "Coritiba",
+"visitante": "Remo",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1039",
+"nome": "Gilberto Rodrigues Castro Junior",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831944",
+"rodada": 6,
+"data": "2026-03-15",
+"mandante": "Cruzeiro",
+"visitante": "Vasco da Gama",
+"gm": "3",
+"gv": "3",
+"arbitro": {
+"id": "14651",
+"nome": "Lucas Paulo Torezin",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "14549",
+"nome": "Adriano de Assis Miranda",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-03-16",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-cruzeiro-mg-x-vasco-da-gama-rj-6-rodada-do-brasileirao-serie-a-2026-15032026",
+"lances": [
+{
+"situacao": "Revisão de possível cartão vermelho",
+"decisao": "Após revisão o árbitro aplica o cartão vermelho",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831939",
+"rodada": 6,
+"data": "2026-03-15",
+"mandante": "Fluminense",
+"visitante": "Athletico Paranaense",
+"gm": "3",
+"gv": "2",
+"arbitro": {
+"id": "19842",
+"nome": "Matheus Delgado Candançan",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "984",
+"nome": "Emerson de Almeida Ferreira",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-03-15",
+"prazo": 0,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-fluminense-rj-x-athletico-paranaense-pr-6-rodada-do-brasileirao-serie-a-2026-15032026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "Após revisão o árbitro aplica o cartão vermelho",
+"veredito": "sem"
+},
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão o árbitro valida o gol",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831945",
+"rodada": 6,
+"data": "2026-03-15",
+"mandante": "Internacional",
+"visitante": "Bahia",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "18855",
+"nome": "Fernando Antonio Mendes de Salles Nascimento Filho",
+"cat": "AB"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831942",
+"rodada": 6,
+"data": "2026-03-15",
+"mandante": "Palmeiras",
+"visitante": "Mirassol",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1180",
+"nome": "Marcio Henrique de Gois",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831943",
+"rodada": 6,
+"data": "2026-03-15",
+"mandante": "Red Bull Bragantino",
+"visitante": "São Paulo",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831941",
+"rodada": 6,
+"data": "2026-03-15",
+"mandante": "Santos",
+"visitante": "Corinthians",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "1100",
+"nome": "Flavio Rodrigues de Souza",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831948",
+"rodada": 6,
+"data": "2026-03-16",
+"mandante": "Chapecoense",
+"visitante": "Grêmio",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "16177",
+"nome": "Bruno Pereira Vasconcelos",
+"cat": "AB"
+},
+"var": {
+"id": "1176",
+"nome": "Thiago Duarte Peixoto",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831956",
+"rodada": 7,
+"data": "2026-03-18",
+"mandante": "Athletico Paranaense",
+"visitante": "Cruzeiro",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "542",
+"nome": "Rodrigo Guarizo Ferreira do Amaral",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831954",
+"rodada": 7,
+"data": "2026-03-18",
+"mandante": "Atlético Mineiro",
+"visitante": "São Paulo",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "18855",
+"nome": "Fernando Antonio Mendes de Salles Nascimento Filho",
+"cat": "AB"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831957",
+"rodada": 7,
+"data": "2026-03-18",
+"mandante": "Bahia",
+"visitante": "Red Bull Bragantino",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "16341",
+"nome": "Charly Wendy Straub Deretti",
+"cat": "FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831953",
+"rodada": 7,
+"data": "2026-03-18",
+"mandante": "Mirassol",
+"visitante": "Coritiba",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831952",
+"rodada": 7,
+"data": "2026-03-18",
+"mandante": "Palmeiras",
+"visitante": "Botafogo",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831951",
+"rodada": 7,
+"data": "2026-03-18",
+"mandante": "Santos",
+"visitante": "Internacional",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831950",
+"rodada": 7,
+"data": "2026-03-18",
+"mandante": "Vasco da Gama",
+"visitante": "Fluminense",
+"gm": "3",
+"gv": "2",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831958",
+"rodada": 7,
+"data": "2026-03-19",
+"mandante": "Chapecoense",
+"visitante": "Corinthians",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "883",
+"nome": "Rodrigo Nunes de Sa",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831949",
+"rodada": 7,
+"data": "2026-03-19",
+"mandante": "Flamengo",
+"visitante": "Remo",
+"gm": "3",
+"gv": "0",
+"arbitro": {
+"id": "16354",
+"nome": "Paulo Cesar Zanovelli da Silva",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14695",
+"nome": "Daiane Muniz",
+"cat": "FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831955",
+"rodada": 7,
+"data": "2026-03-19",
+"mandante": "Grêmio",
+"visitante": "Vitória",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "19456",
+"nome": "Alex Gomes Stefano",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-03-20",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-gremio-rs-x-vitoria-ba-7-rodada-do-brasileirao-serie-a-2026-19032026",
+"lances": [
+{
+"situacao": "Ação de área penal",
+"decisao": "Após revisão o árbitro anula o penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831959",
+"rodada": 8,
+"data": "2026-03-21",
+"mandante": "Fluminense",
+"visitante": "Atlético Mineiro",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "1100",
+"nome": "Flavio Rodrigues de Souza",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "542",
+"nome": "Rodrigo Guarizo Ferreira do Amaral",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831963",
+"rodada": 8,
+"data": "2026-03-21",
+"mandante": "Red Bull Bragantino",
+"visitante": "Botafogo",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "20746",
+"nome": "Lucas Casagrande",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-03-21",
+"prazo": 0,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-red-bull-bragantino-sp-x-botafogo-rj-8-rodada-do-brasileirao-serie-a-2026-21032026",
+"lances": [
+{
+"situacao": "Ação de área penal",
+"decisao": "Após revisão o árbitro marca um penal",
+"veredito": "sem"
+},
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão o árbitro anula o gol",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831961",
+"rodada": 8,
+"data": "2026-03-21",
+"mandante": "São Paulo",
+"visitante": "Palmeiras",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831966",
+"rodada": 8,
+"data": "2026-03-22",
+"mandante": "Athletico Paranaense",
+"visitante": "Coritiba",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-03-22",
+"prazo": 0,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-athletico-paranaense-pr-x-coritiba-pr-8-rodada-do-brasileirao-serie-a-2026-22032026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "Após revisão o árbitro aplica o cartão vermelho",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831962",
+"rodada": 8,
+"data": "2026-03-22",
+"mandante": "Corinthians",
+"visitante": "Flamengo",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-03-23",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-corinthians-sp-x-flamengo-rj-8-rodada-do-brasileirao-serie-a-2026-22032026",
+"lances": [
+{
+"situacao": "Revisão de possível cartão vermelho",
+"decisao": "Após revisão o árbitro mantém a decisão de cartão vermelho",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831964",
+"rodada": 8,
+"data": "2026-03-22",
+"mandante": "Cruzeiro",
+"visitante": "Santos",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "962",
+"nome": "Diego Pombo Lopez",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831965",
+"rodada": 8,
+"data": "2026-03-22",
+"mandante": "Internacional",
+"visitante": "Chapecoense",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1049",
+"nome": "Carlos Eduardo Nunes Braga",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-03-23",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-internacional-rs-x-chapecoense-sc-8-rodada-do-brasileirao-serie-a-2026-22032026",
+"lances": [
+{
+"situacao": "Ação de área penal",
+"decisao": "Após revisão o árbitro marca um penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831968",
+"rodada": 8,
+"data": "2026-03-22",
+"mandante": "Remo",
+"visitante": "Bahia",
+"gm": "4",
+"gv": "1",
+"arbitro": {
+"id": "19463",
+"nome": "Joao Vitor Gobi",
+"cat": "AB"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831960",
+"rodada": 8,
+"data": "2026-03-22",
+"mandante": "Vasco da Gama",
+"visitante": "Grêmio",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1173",
+"nome": "Jose Claudio Rocha Filho",
+"cat": "VAR-MASTER"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-03-22",
+"prazo": 0,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-vasco-da-gama-rj-x-gremio-rs-8-rodada-do-brasileirao-serie-a-2026-22032026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão factual de impedimento o árbitro valida o gol",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831967",
+"rodada": 8,
+"data": "2026-03-22",
+"mandante": "Vitória",
+"visitante": "Mirassol",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "885",
+"nome": "Wagner do Nascimento Magalhaes",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "629",
+"nome": "Heber Roberto Lopes",
+"cat": "MASTER"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831978",
+"rodada": 9,
+"data": "2026-04-01",
+"mandante": "Bahia",
+"visitante": "Athletico Paranaense",
+"gm": "3",
+"gv": "0",
+"arbitro": {
+"id": "14984",
+"nome": "Jonathan Benkenstein Pinheiro",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1049",
+"nome": "Carlos Eduardo Nunes Braga",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-04-02",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-bahia-ba-x-athletico-paranaense-pr-9-rodada-do-brasileirao-serie-a-2026-01042026",
+"lances": [
+{
+"situacao": "Ação de área penal",
+"decisao": "Após revisão o árbitro anula o penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831971",
+"rodada": 9,
+"data": "2026-04-01",
+"mandante": "Botafogo",
+"visitante": "Mirassol",
+"gm": "3",
+"gv": "2",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1039",
+"nome": "Gilberto Rodrigues Castro Junior",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-04-02",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-botafogo-rj-x-mirassol-sp-9-rodada-do-brasileirao-serie-a-2026-01042026",
+"lances": [
+{
+"situacao": "Ação de área penal",
+"decisao": "Após revisão o árbitro marca um penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831977",
+"rodada": 9,
+"data": "2026-04-01",
+"mandante": "Coritiba",
+"visitante": "Vasco da Gama",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14695",
+"nome": "Daiane Muniz",
+"cat": "FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831975",
+"rodada": 9,
+"data": "2026-04-01",
+"mandante": "Cruzeiro",
+"visitante": "Vitória",
+"gm": "3",
+"gv": "0",
+"arbitro": {
+"id": "19458",
+"nome": "Yuri Elino Ferreira da Cruz",
+"cat": "AB"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-04-02",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-cruzeiro-mg-x-vitoria-ba-9-rodada-do-brasileirao-serie-a-2026-01042026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão o árbitro anula o gol por infração de mão em APP.",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831970",
+"rodada": 9,
+"data": "2026-04-01",
+"mandante": "Fluminense",
+"visitante": "Corinthians",
+"gm": "3",
+"gv": "1",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-04-02",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-fluminense-rj-x-corinthians-sp-9-rodada-do-brasileirao-serie-a-2026-01042026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "Após revisão o árbitro aplica o cartão vermelho",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831976",
+"rodada": 9,
+"data": "2026-04-01",
+"mandante": "Internacional",
+"visitante": "São Paulo",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "20746",
+"nome": "Lucas Casagrande",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831979",
+"rodada": 9,
+"data": "2026-04-02",
+"mandante": "Chapecoense",
+"visitante": "Atlético Mineiro",
+"gm": "0",
+"gv": "4",
+"arbitro": {
+"id": "19463",
+"nome": "Joao Vitor Gobi",
+"cat": "AB"
+},
+"var": {
+"id": "1180",
+"nome": "Marcio Henrique de Gois",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831973",
+"rodada": 9,
+"data": "2026-04-02",
+"mandante": "Palmeiras",
+"visitante": "Grêmio",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831974",
+"rodada": 9,
+"data": "2026-04-02",
+"mandante": "Red Bull Bragantino",
+"visitante": "Flamengo",
+"gm": "3",
+"gv": "0",
+"arbitro": {
+"id": "18855",
+"nome": "Fernando Antonio Mendes de Salles Nascimento Filho",
+"cat": "AB"
+},
+"var": {
+"id": "962",
+"nome": "Diego Pombo Lopez",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-04-03",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-red-bull-bragantino-sp-x-flamengo-rj-9-rodada-do-brasileirao-serie-a-2026-02042026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "Após revisão o árbitro retira o cartão amarelo e aplica o cartão vermelho",
+"veredito": "sem"
+},
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão o árbitro anula o gol por infração de mão em APP.",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831972",
+"rodada": 9,
+"data": "2026-04-02",
+"mandante": "Santos",
+"visitante": "Remo",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "14596",
+"nome": "Savio Pereira Sampaio",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "629",
+"nome": "Heber Roberto Lopes",
+"cat": "MASTER"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-04-03",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-santos-sp-x-remo-pa-9-rodada-do-brasileirao-serie-a-2026-02042026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão factual de impedimento o árbitro valida o gol",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831987",
+"rodada": 10,
+"data": "2026-04-04",
+"mandante": "Coritiba",
+"visitante": "Fluminense",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-04-05",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-coritiba-pr-x-fluminense-rj-10-rodada-do-brasileirao-serie-a-2026-04042026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão o árbitro anula o gol por falta em APP.",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831982",
+"rodada": 10,
+"data": "2026-04-04",
+"mandante": "São Paulo",
+"visitante": "Cruzeiro",
+"gm": "4",
+"gv": "1",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "2395",
+"nome": "Rafael Traci",
+"cat": "MASTER"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-04-05",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-sao-paulo-sp-x-cruzeiro-mg-10-rodada-do-brasileirao-serie-a-2026-04042026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "Após revisão o árbitro retira o cartão vermelho e aplica o cartão amarelo",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831981",
+"rodada": 10,
+"data": "2026-04-04",
+"mandante": "Vasco da Gama",
+"visitante": "Botafogo",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "885",
+"nome": "Wagner do Nascimento Magalhaes",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831985",
+"rodada": 10,
+"data": "2026-04-05",
+"mandante": "Atlético Mineiro",
+"visitante": "Athletico Paranaense",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "19842",
+"nome": "Matheus Delgado Candançan",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1176",
+"nome": "Thiago Duarte Peixoto",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831988",
+"rodada": 10,
+"data": "2026-04-05",
+"mandante": "Bahia",
+"visitante": "Palmeiras",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "20746",
+"nome": "Lucas Casagrande",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831989",
+"rodada": 10,
+"data": "2026-04-05",
+"mandante": "Chapecoense",
+"visitante": "Vitória",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "14984",
+"nome": "Jonathan Benkenstein Pinheiro",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "14695",
+"nome": "Daiane Muniz",
+"cat": "FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831983",
+"rodada": 10,
+"data": "2026-04-05",
+"mandante": "Corinthians",
+"visitante": "Internacional",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "16164",
+"nome": "Felipe Fernandes de Lima",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831980",
+"rodada": 10,
+"data": "2026-04-05",
+"mandante": "Flamengo",
+"visitante": "Santos",
+"gm": "3",
+"gv": "1",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "984",
+"nome": "Emerson de Almeida Ferreira",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-04-06",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-flamengo-rj-x-santos-sp-10-rodada-do-brasileirao-serie-a-2026-05042026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "Após revisão factual de impedimento o árbitro anula o gol",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831986",
+"rodada": 10,
+"data": "2026-04-05",
+"mandante": "Grêmio",
+"visitante": "Remo",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "1019",
+"nome": "Edina Alves Batista",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1049",
+"nome": "Carlos Eduardo Nunes Braga",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-04-06",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-gremio-rs-x-remo-pa-10-rodada-do-brasileirao-serie-a-2026-05042026",
+"lances": [
+{
+"situacao": "Ação de área penal",
+"decisao": "Após revisão a árbitra marca um penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831984",
+"rodada": 10,
+"data": "2026-04-05",
+"mandante": "Mirassol",
+"visitante": "Red Bull Bragantino",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "1100",
+"nome": "Flavio Rodrigues de Souza",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "542",
+"nome": "Rodrigo Guarizo Ferreira do Amaral",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831996",
+"rodada": 11,
+"data": "2026-04-11",
+"mandante": "Internacional",
+"visitante": "Grêmio",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831994",
+"rodada": 11,
+"data": "2026-04-11",
+"mandante": "Mirassol",
+"visitante": "Bahia",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "16354",
+"nome": "Paulo Cesar Zanovelli da Silva",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831999",
+"rodada": 11,
+"data": "2026-04-11",
+"mandante": "Remo",
+"visitante": "Vasco da Gama",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831992",
+"rodada": 11,
+"data": "2026-04-11",
+"mandante": "Santos",
+"visitante": "Atlético Mineiro",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "2395",
+"nome": "Rafael Traci",
+"cat": "MASTER"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-04-12",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-santos-sp-x-atletico-mineiro-mg-11-rodada-do-brasileirao-serie-a-2026-11042026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão o árbitro anula o gol por mão de imediatez",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831998",
+"rodada": 11,
+"data": "2026-04-11",
+"mandante": "Vitória",
+"visitante": "São Paulo",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831997",
+"rodada": 11,
+"data": "2026-04-12",
+"mandante": "Athletico Paranaense",
+"visitante": "Chapecoense",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "19449",
+"nome": "Andre Luiz Skettino Policarpo Bento",
+"cat": "AB"
+},
+"var": {
+"id": "542",
+"nome": "Rodrigo Guarizo Ferreira do Amaral",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831991",
+"rodada": 11,
+"data": "2026-04-12",
+"mandante": "Botafogo",
+"visitante": "Coritiba",
+"gm": "2",
+"gv": "2",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "962",
+"nome": "Diego Pombo Lopez",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831993",
+"rodada": 11,
+"data": "2026-04-12",
+"mandante": "Corinthians",
+"visitante": "Palmeiras",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "1100",
+"nome": "Flavio Rodrigues de Souza",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-04-13",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-corinthians-sp-x-palmeiras-sp-11-rodada-do-brasileirao-serie-a-2026-12042026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "Após revisão o árbitro aplica o cartão vermelho",
+"veredito": "sem"
+},
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "Após revisão o árbitro retira o cartão amarelo e aplica o cartão vermelho",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "831995",
+"rodada": 11,
+"data": "2026-04-12",
+"mandante": "Cruzeiro",
+"visitante": "Red Bull Bragantino",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1049",
+"nome": "Carlos Eduardo Nunes Braga",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "831990",
+"rodada": 11,
+"data": "2026-04-12",
+"mandante": "Fluminense",
+"visitante": "Flamengo",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832009",
+"rodada": 12,
+"data": "2026-04-18",
+"mandante": "Chapecoense",
+"visitante": "Botafogo",
+"gm": "1",
+"gv": "4",
+"arbitro": {
+"id": "19842",
+"nome": "Matheus Delgado Candançan",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832005",
+"rodada": 12,
+"data": "2026-04-18",
+"mandante": "Cruzeiro",
+"visitante": "Grêmio",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1176",
+"nome": "Thiago Duarte Peixoto",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832001",
+"rodada": 12,
+"data": "2026-04-18",
+"mandante": "Vasco da Gama",
+"visitante": "São Paulo",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "14596",
+"nome": "Savio Pereira Sampaio",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-04-19",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-vasco-da-gama-rj-x-sao-paulo-sp-12-rodada-do-brasileirao-serie-a-2026-18042026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "Após revisão o árbitro marca um penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832008",
+"rodada": 12,
+"data": "2026-04-18",
+"mandante": "Vitória",
+"visitante": "Corinthians",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "19456",
+"nome": "Alex Gomes Stefano",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832007",
+"rodada": 12,
+"data": "2026-04-19",
+"mandante": "Coritiba",
+"visitante": "Atlético Mineiro",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "18855",
+"nome": "Fernando Antonio Mendes de Salles Nascimento Filho",
+"cat": "AB"
+},
+"var": {
+"id": "1064",
+"nome": "Rodrigo Carvalhaes de Miranda",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832000",
+"rodada": 12,
+"data": "2026-04-19",
+"mandante": "Flamengo",
+"visitante": "Bahia",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "1100",
+"nome": "Flavio Rodrigues de Souza",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832006",
+"rodada": 12,
+"data": "2026-04-19",
+"mandante": "Internacional",
+"visitante": "Mirassol",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "883",
+"nome": "Rodrigo Nunes de Sa",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832003",
+"rodada": 12,
+"data": "2026-04-19",
+"mandante": "Palmeiras",
+"visitante": "Athletico Paranaense",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "16164",
+"nome": "Felipe Fernandes de Lima",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-04-20",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-palmeiras-sp-x-athletico-paranaense-pr-12-rodada-do-brasileirao-serie-a-2026-19042026",
+"lances": [
+{
+"situacao": "Ação de área penal",
+"decisao": "Após revisão o árbitro anula o penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832004",
+"rodada": 12,
+"data": "2026-04-19",
+"mandante": "Red Bull Bragantino",
+"visitante": "Remo",
+"gm": "4",
+"gv": "2",
+"arbitro": {
+"id": "14984",
+"nome": "Jonathan Benkenstein Pinheiro",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "962",
+"nome": "Diego Pombo Lopez",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832002",
+"rodada": 12,
+"data": "2026-04-19",
+"mandante": "Santos",
+"visitante": "Fluminense",
+"gm": "2",
+"gv": "3",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832018",
+"rodada": 13,
+"data": "2026-04-25",
+"mandante": "Bahia",
+"visitante": "Santos",
+"gm": "2",
+"gv": "2",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-04-26",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-bahia-ba-x-santos-sp-13-rodada-do-brasileirao-serie-a-2026-25042026",
+"lances": [
+{
+"situacao": "Ação de área penal",
+"decisao": "Após revisão o árbitro marca um penal",
+"veredito": "sem"
+},
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "Após revisão o árbitro marca um penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832011",
+"rodada": 13,
+"data": "2026-04-25",
+"mandante": "Botafogo",
+"visitante": "Internacional",
+"gm": "2",
+"gv": "2",
+"arbitro": {
+"id": "18855",
+"nome": "Fernando Antonio Mendes de Salles Nascimento Filho",
+"cat": "AB"
+},
+"var": {
+"id": "629",
+"nome": "Heber Roberto Lopes",
+"cat": "MASTER"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832019",
+"rodada": 13,
+"data": "2026-04-25",
+"mandante": "Remo",
+"visitante": "Cruzeiro",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832012",
+"rodada": 13,
+"data": "2026-04-25",
+"mandante": "São Paulo",
+"visitante": "Mirassol",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1064",
+"nome": "Rodrigo Carvalhaes de Miranda",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832017",
+"rodada": 13,
+"data": "2026-04-26",
+"mandante": "Athletico Paranaense",
+"visitante": "Vitória",
+"gm": "3",
+"gv": "1",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "883",
+"nome": "Rodrigo Nunes de Sa",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832015",
+"rodada": 13,
+"data": "2026-04-26",
+"mandante": "Atlético Mineiro",
+"visitante": "Flamengo",
+"gm": "0",
+"gv": "4",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-04-27",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-atletico-mineiro-mg-x-flamengo-rj-13-rodada-do-brasileirao-serie-a-2026-26042026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão factual de impedimento o árbitro valida o gol",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832013",
+"rodada": 13,
+"data": "2026-04-26",
+"mandante": "Corinthians",
+"visitante": "Vasco da Gama",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "2395",
+"nome": "Rafael Traci",
+"cat": "MASTER"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832010",
+"rodada": 13,
+"data": "2026-04-26",
+"mandante": "Fluminense",
+"visitante": "Chapecoense",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "14596",
+"nome": "Savio Pereira Sampaio",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "984",
+"nome": "Emerson de Almeida Ferreira",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-04-27",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-fluminense-rj-x-chapecoense-sc-13-rodada-do-brasileirao-serie-a-2026-26042026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "Após revisão o árbitro marca um penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832016",
+"rodada": 13,
+"data": "2026-04-26",
+"mandante": "Grêmio",
+"visitante": "Coritiba",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "16164",
+"nome": "Felipe Fernandes de Lima",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "542",
+"nome": "Rodrigo Guarizo Ferreira do Amaral",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-04-27",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-gremio-rs-x-coritiba-pr-13-rodada-do-brasileirao-serie-a-2026-26042026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão factual de impedimento o árbitro anula o gol",
+"veredito": "sem"
+},
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão factual de impedimento o árbitro anula o gol",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832014",
+"rodada": 13,
+"data": "2026-04-26",
+"mandante": "Red Bull Bragantino",
+"visitante": "Palmeiras",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "19463",
+"nome": "Joao Vitor Gobi",
+"cat": "AB"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832027",
+"rodada": 14,
+"data": "2026-05-02",
+"mandante": "Athletico Paranaense",
+"visitante": "Grêmio",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "14596",
+"nome": "Savio Pereira Sampaio",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "1064",
+"nome": "Rodrigo Carvalhaes de Miranda",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-03",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-athletico-paranaense-pr-x-gremio-rs-14-rodada-do-brasileirao-serie-a-2026-02052026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "Após revisão o árbitro retira o cartão amarelo e aplica o cartão vermelho",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832021",
+"rodada": 14,
+"data": "2026-05-02",
+"mandante": "Botafogo",
+"visitante": "Remo",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832025",
+"rodada": 14,
+"data": "2026-05-02",
+"mandante": "Cruzeiro",
+"visitante": "Atlético Mineiro",
+"gm": "1",
+"gv": "3",
+"arbitro": {
+"id": "1100",
+"nome": "Flavio Rodrigues de Souza",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "542",
+"nome": "Rodrigo Guarizo Ferreira do Amaral",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-03",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-cruzeiro-mg-x-atletico-mineiro-mg-14-rodada-do-brasileirao-serie-a-2026-02052026",
+"lances": [
+{
+"situacao": "Ação de área penal",
+"decisao": "Após revisão o árbitro marca um penal",
+"veredito": "sem"
+},
+{
+"situacao": "Revisão de possível cartão vermelho",
+"decisao": "Após revisão o árbitro retira o cartão amarelo e aplica o cartão vermelho",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832023",
+"rodada": 14,
+"data": "2026-05-02",
+"mandante": "Palmeiras",
+"visitante": "Santos",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "962",
+"nome": "Diego Pombo Lopez",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-03",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-palmeiras-sp-x-santos-sp-14-rodada-do-brasileirao-serie-a-2026-02052026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão o árbitro anula o gol por mão de imediatez",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832028",
+"rodada": 14,
+"data": "2026-05-02",
+"mandante": "Vitória",
+"visitante": "Coritiba",
+"gm": "4",
+"gv": "1",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832029",
+"rodada": 14,
+"data": "2026-05-03",
+"mandante": "Chapecoense",
+"visitante": "Red Bull Bragantino",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "16354",
+"nome": "Paulo Cesar Zanovelli da Silva",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-04",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-chapecoense-sc-x-red-bull-bragantino-sp-14-rodada-do-brasileirao-serie-a-2026-03052026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "Após revisão o árbitro retira o cartão vermelho e aplica o cartão amarelo",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832020",
+"rodada": 14,
+"data": "2026-05-03",
+"mandante": "Flamengo",
+"visitante": "Vasco da Gama",
+"gm": "2",
+"gv": "2",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-03",
+"prazo": 0,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-flamengo-rj-x-vasco-da-gama-rj-14-rodada-do-brasileirao-serie-a-2026-03052026",
+"lances": [
+{
+"situacao": "Ação de área penal",
+"decisao": "Após revisão o árbitro marca um penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832026",
+"rodada": 14,
+"data": "2026-05-03",
+"mandante": "Internacional",
+"visitante": "Fluminense",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "16164",
+"nome": "Felipe Fernandes de Lima",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832024",
+"rodada": 14,
+"data": "2026-05-03",
+"mandante": "Mirassol",
+"visitante": "Corinthians",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "19842",
+"nome": "Matheus Delgado Candançan",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1180",
+"nome": "Marcio Henrique de Gois",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-04",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-mirassol-sp-x-corinthians-sp-14-rodada-do-brasileirao-serie-a-2026-03052026",
+"lances": [
+{
+"situacao": "Revisão de possível cartão vermelho",
+"decisao": "Após revisão o árbitro retira o cartão vermelho o e aplica o cartão amarelo",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832022",
+"rodada": 14,
+"data": "2026-05-03",
+"mandante": "São Paulo",
+"visitante": "Bahia",
+"gm": "2",
+"gv": "2",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832038",
+"rodada": 15,
+"data": "2026-05-09",
+"mandante": "Bahia",
+"visitante": "Cruzeiro",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14909",
+"nome": "Antonio Magno Lima Cordeiro",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-10",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-bahia-ba-x-cruzeiro-mg-15-rodada-do-brasileirao-serie-a-2026-09052026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão factual de impedimento o árbitro valida o gol",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832037",
+"rodada": 15,
+"data": "2026-05-09",
+"mandante": "Coritiba",
+"visitante": "Internacional",
+"gm": "2",
+"gv": "2",
+"arbitro": {
+"id": "885",
+"nome": "Wagner do Nascimento Magalhaes",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "1039",
+"nome": "Gilberto Rodrigues Castro Junior",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832030",
+"rodada": 15,
+"data": "2026-05-09",
+"mandante": "Fluminense",
+"visitante": "Vitória",
+"gm": "2",
+"gv": "2",
+"arbitro": {
+"id": "1181",
+"nome": "Braulio da Silva Machado",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-10",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-fluminense-rj-x-vitoria-ba-15-rodada-do-brasileirao-serie-a-2026-09052026",
+"lances": [
+{
+"situacao": "Ação de área penal",
+"decisao": "Após revisão o árbitro marca um penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832035",
+"rodada": 15,
+"data": "2026-05-10",
+"mandante": "Atlético Mineiro",
+"visitante": "Botafogo",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "962",
+"nome": "Diego Pombo Lopez",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832033",
+"rodada": 15,
+"data": "2026-05-10",
+"mandante": "Corinthians",
+"visitante": "São Paulo",
+"gm": "3",
+"gv": "2",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-11",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-corinthians-sp-x-sao-paulo-sp-15-rodada-do-brasileirao-serie-a-2026-10052026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "Após revisão o árbitro mantém a decisão de campo",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832036",
+"rodada": 15,
+"data": "2026-05-10",
+"mandante": "Grêmio",
+"visitante": "Flamengo",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832034",
+"rodada": 15,
+"data": "2026-05-10",
+"mandante": "Mirassol",
+"visitante": "Chapecoense",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "16164",
+"nome": "Felipe Fernandes de Lima",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832039",
+"rodada": 15,
+"data": "2026-05-10",
+"mandante": "Remo",
+"visitante": "Palmeiras",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "2395",
+"nome": "Rafael Traci",
+"cat": "MASTER"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-11",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-remo-pa-x-palmeiras-sp-15-rodada-do-brasileirao-serie-a-2026-10052026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "Após revisão o árbitro retira o cartão amarelo e aplica o cartão vermelho",
+"veredito": "sem"
+},
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão o árbitro anula o gol por infração de mão em APP",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832032",
+"rodada": 15,
+"data": "2026-05-10",
+"mandante": "Santos",
+"visitante": "Red Bull Bragantino",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "19456",
+"nome": "Alex Gomes Stefano",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1180",
+"nome": "Marcio Henrique de Gois",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832031",
+"rodada": 15,
+"data": "2026-05-10",
+"mandante": "Vasco da Gama",
+"visitante": "Athletico Paranaense",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832045",
+"rodada": 16,
+"data": "2026-05-16",
+"mandante": "Atlético Mineiro",
+"visitante": "Mirassol",
+"gm": "3",
+"gv": "1",
+"arbitro": {
+"id": "20746",
+"nome": "Lucas Casagrande",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832040",
+"rodada": 16,
+"data": "2026-05-16",
+"mandante": "Fluminense",
+"visitante": "São Paulo",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "2395",
+"nome": "Rafael Traci",
+"cat": "MASTER"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-19",
+"prazo": 3,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-16-rodada-do-brasileirao-serie-a-2026-16052026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão factual de impedimento o árbitro anula o gol",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832046",
+"rodada": 16,
+"data": "2026-05-16",
+"mandante": "Internacional",
+"visitante": "Vasco da Gama",
+"gm": "4",
+"gv": "1",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "542",
+"nome": "Rodrigo Guarizo Ferreira do Amaral",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-18",
+"prazo": 2,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-internacional-rs-x-vasco-da-gama-rj-16-rodada-do-brasileirao-serie-a-2026-16052026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão factual de impedimento o árbitro anula o gol",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832043",
+"rodada": 16,
+"data": "2026-05-16",
+"mandante": "Palmeiras",
+"visitante": "Cruzeiro",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "14596",
+"nome": "Savio Pereira Sampaio",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832047",
+"rodada": 16,
+"data": "2026-05-17",
+"mandante": "Athletico Paranaense",
+"visitante": "Flamengo",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "984",
+"nome": "Emerson de Almeida Ferreira",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832048",
+"rodada": 16,
+"data": "2026-05-17",
+"mandante": "Bahia",
+"visitante": "Grêmio",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "18855",
+"nome": "Fernando Antonio Mendes de Salles Nascimento Filho",
+"cat": "AB"
+},
+"var": {
+"id": "1173",
+"nome": "Jose Claudio Rocha Filho",
+"cat": "VAR-MASTER"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832041",
+"rodada": 16,
+"data": "2026-05-17",
+"mandante": "Botafogo",
+"visitante": "Corinthians",
+"gm": "3",
+"gv": "1",
+"arbitro": {
+"id": "16164",
+"nome": "Felipe Fernandes de Lima",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-18",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-botafogo-rj-x-corinthians-sp-16-rodada-do-brasileirao-serie-a-2026-17052026",
+"lances": [
+{
+"situacao": "Revisão de um possível não penal",
+"decisao": "Após revisão o árbitro marca anula o penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832049",
+"rodada": 16,
+"data": "2026-05-17",
+"mandante": "Chapecoense",
+"visitante": "Remo",
+"gm": "2",
+"gv": "3",
+"arbitro": {
+"id": "19456",
+"nome": "Alex Gomes Stefano",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832044",
+"rodada": 16,
+"data": "2026-05-17",
+"mandante": "Red Bull Bragantino",
+"visitante": "Vitória",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "885",
+"nome": "Wagner do Nascimento Magalhaes",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "14909",
+"nome": "Antonio Magno Lima Cordeiro",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-18",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-red-bull-bragantino-sp-x-vitoria-ba-16-rodada-do-brasileirao-serie-a-2026-17052026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "Após revisão o árbitro marca um penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832042",
+"rodada": 16,
+"data": "2026-05-17",
+"mandante": "Santos",
+"visitante": "Coritiba",
+"gm": "0",
+"gv": "3",
+"arbitro": {
+"id": "16354",
+"nome": "Paulo Cesar Zanovelli da Silva",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832050",
+"rodada": 17,
+"data": "2026-05-23",
+"mandante": "Flamengo",
+"visitante": "Palmeiras",
+"gm": "0",
+"gv": "3",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-24",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-flamengo-x-palmeiras-17-rodada-do-brasileirao-serie-a-2026-23052026",
+"lances": [
+{
+"situacao": "Checagem de um possível cartão vermelho",
+"decisao": "Após checagem a decisão de campo é mantida",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832056",
+"rodada": 17,
+"data": "2026-05-23",
+"mandante": "Grêmio",
+"visitante": "Santos",
+"gm": "3",
+"gv": "2",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "2395",
+"nome": "Rafael Traci",
+"cat": "MASTER"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832054",
+"rodada": 17,
+"data": "2026-05-23",
+"mandante": "Mirassol",
+"visitante": "Fluminense",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "14596",
+"nome": "Savio Pereira Sampaio",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-24",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-mirassol-x-fluminense-17-rodada-do-brasileirao-serie-a-2026-23052026",
+"lances": [
+{
+"situacao": "Revisão de um possível não penal",
+"decisao": "Após revisão o árbitro anula o penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832052",
+"rodada": 17,
+"data": "2026-05-23",
+"mandante": "São Paulo",
+"visitante": "Botafogo",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "20746",
+"nome": "Lucas Casagrande",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "629",
+"nome": "Heber Roberto Lopes",
+"cat": "MASTER"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832058",
+"rodada": 17,
+"data": "2026-05-23",
+"mandante": "Vitória",
+"visitante": "Internacional",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "16164",
+"nome": "Felipe Fernandes de Lima",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832053",
+"rodada": 17,
+"data": "2026-05-24",
+"mandante": "Corinthians",
+"visitante": "Atlético Mineiro",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832055",
+"rodada": 17,
+"data": "2026-05-24",
+"mandante": "Cruzeiro",
+"visitante": "Chapecoense",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "1100",
+"nome": "Flavio Rodrigues de Souza",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "542",
+"nome": "Rodrigo Guarizo Ferreira do Amaral",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-25",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-cruzeiro-x-chapecoense-17-rodada-do-brasileirao-serie-a-2026-24052026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão o árbitro anula o gol por falta em APP.",
+"veredito": "sem"
+},
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "Após revisão o árbitro anula o penal e marca impedimento por interferência no adversário",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832059",
+"rodada": 17,
+"data": "2026-05-24",
+"mandante": "Remo",
+"visitante": "Athletico Paranaense",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1173",
+"nome": "Jose Claudio Rocha Filho",
+"cat": "VAR-MASTER"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-25",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-remo-x-athletico-paranaense-17-rodada-do-brasileirao-serie-a-2026-24052026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão o árbitro anula o gol por infração de mão de imediatez",
+"veredito": "sem"
+},
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão factual de impedimento o árbitro anula o gol",
+"veredito": "sem"
+},
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "Após revisão o árbitro anula o penal",
+"veredito": "sem"
+},
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "Após revisão o árbitro aplica o cartão vermelho por gesto ofensivo",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832051",
+"rodada": 17,
+"data": "2026-05-24",
+"mandante": "Vasco da Gama",
+"visitante": "Red Bull Bragantino",
+"gm": "0",
+"gv": "3",
+"arbitro": {
+"id": "18855",
+"nome": "Fernando Antonio Mendes de Salles Nascimento Filho",
+"cat": "AB"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-25",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-vasco-da-gama-x-red-bull-bragantino-17-rodada-do-brasileirao-serie-a-2026-24052026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "Após revisão o árbitro marca um penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832057",
+"rodada": 17,
+"data": "2026-05-25",
+"mandante": "Coritiba",
+"visitante": "Bahia",
+"gm": "3",
+"gv": "2",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832067",
+"rodada": 18,
+"data": "2026-05-30",
+"mandante": "Athletico Paranaense",
+"visitante": "Mirassol",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "18855",
+"nome": "Fernando Antonio Mendes de Salles Nascimento Filho",
+"cat": "AB"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832068",
+"rodada": 18,
+"data": "2026-05-30",
+"mandante": "Bahia",
+"visitante": "Botafogo",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1180",
+"nome": "Marcio Henrique de Gois",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-31",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-bahia-x-botafogo-18-rodada-do-brasileirao-serie-a-2026-30052026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "Após revisão o árbitro retira o cartão vermelho e aplica o cartão amarelo.",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832060",
+"rodada": 18,
+"data": "2026-05-30",
+"mandante": "Flamengo",
+"visitante": "Coritiba",
+"gm": "3",
+"gv": "0",
+"arbitro": {
+"id": "1100",
+"nome": "Flavio Rodrigues de Souza",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "962",
+"nome": "Diego Pombo Lopez",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-30",
+"prazo": 0,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-flamengo-x-coritiba-18-rodada-do-brasileirao-serie-a-2026-30052026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "Após revisão o árbitro retira o cartão amarelo e aplica o cartão vermelho",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832066",
+"rodada": 18,
+"data": "2026-05-30",
+"mandante": "Grêmio",
+"visitante": "Corinthians",
+"gm": "1",
+"gv": "3",
+"arbitro": {
+"id": "14651",
+"nome": "Lucas Paulo Torezin",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832062",
+"rodada": 18,
+"data": "2026-05-30",
+"mandante": "Santos",
+"visitante": "Vitória",
+"gm": "3",
+"gv": "1",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-31",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-santos-x-vitoria-18-rodada-do-brasileirao-serie-a-2026-30052026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "Após revisão o árbitro aplica o cartão vermelho por gesto ofensivo",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832065",
+"rodada": 18,
+"data": "2026-05-31",
+"mandante": "Cruzeiro",
+"visitante": "Fluminense",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "20746",
+"nome": "Lucas Casagrande",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1176",
+"nome": "Thiago Duarte Peixoto",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832063",
+"rodada": 18,
+"data": "2026-05-31",
+"mandante": "Palmeiras",
+"visitante": "Chapecoense",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "16164",
+"nome": "Felipe Fernandes de Lima",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "14909",
+"nome": "Antonio Magno Lima Cordeiro",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": {
+"publicado": "2026-05-31",
+"prazo": 0,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-palmeiras-x-chapecoense-18-rodada-do-brasileirao-serie-a-2026-31052026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão o árbitro anula o gol por falta em APP.",
+"veredito": "sem"
+},
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "Após revisão o árbitro marca um penal",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832064",
+"rodada": 18,
+"data": "2026-05-31",
+"mandante": "Red Bull Bragantino",
+"visitante": "Internacional",
+"gm": "3",
+"gv": "1",
+"arbitro": {
+"id": "19456",
+"nome": "Alex Gomes Stefano",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832069",
+"rodada": 18,
+"data": "2026-05-31",
+"mandante": "Remo",
+"visitante": "São Paulo",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "14984",
+"nome": "Jonathan Benkenstein Pinheiro",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1115",
+"nome": "Philip Georg Bennett",
+"cat": "AB"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832061",
+"rodada": 18,
+"data": "2026-05-31",
+"mandante": "Vasco da Gama",
+"visitante": "Atlético Mineiro",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "2395",
+"nome": "Rafael Traci",
+"cat": "MASTER"
+},
+"gestao": "cintra",
+"analise": null
+},
+{
+"id": "832071",
+"rodada": 19,
+"data": "2026-07-16",
+"mandante": "Botafogo",
+"visitante": "Santos",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1039",
+"nome": "Gilberto Rodrigues Castro Junior",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-07-17",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-botafogo-rj-x-santos-sp-19-rodada-do-brasileirao-serie-b-2026-16072026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão factual de impedimento o árbitro valida o gol",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832078",
+"rodada": 19,
+"data": "2026-07-16",
+"mandante": "Vitória",
+"visitante": "Vasco da Gama",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "19842",
+"nome": "Matheus Delgado Candançan",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "629",
+"nome": "Heber Roberto Lopes",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832070",
+"rodada": 19,
+"data": "2026-07-17",
+"mandante": "Fluminense",
+"visitante": "Red Bull Bragantino",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "984",
+"nome": "Emerson de Almeida Ferreira",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832074",
+"rodada": 19,
+"data": "2026-07-17",
+"mandante": "Mirassol",
+"visitante": "Grêmio",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-07-18",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-mirassol-sp-x-gremio-rs-19-rodada-do-brasileirao-serie-a-2026-17072026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "Após revisão o árbitro retira o cartão vermelho e aplica o cartão amarelo.",
+"veredito": "sem"
+},
+{
+"situacao": "Erro de identidade em apresentação de cartão amarelo",
+"decisao": "Após revisão factual por erro de identidade o árbitro aplica o cartão amarelo ao jogador infrator",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832075",
+"rodada": 19,
+"data": "2026-07-21",
+"mandante": "Atlético Mineiro",
+"visitante": "Bahia",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "1181",
+"nome": "Braulio da Silva Machado",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832079",
+"rodada": 19,
+"data": "2026-07-22",
+"mandante": "Chapecoense",
+"visitante": "Flamengo",
+"gm": "0",
+"gv": "4",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832077",
+"rodada": 19,
+"data": "2026-07-22",
+"mandante": "Coritiba",
+"visitante": "Palmeiras",
+"gm": "1",
+"gv": "3",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832076",
+"rodada": 19,
+"data": "2026-07-22",
+"mandante": "Internacional",
+"visitante": "Cruzeiro",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "1100",
+"nome": "Flavio Rodrigues de Souza",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1049",
+"nome": "Carlos Eduardo Nunes Braga",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832072",
+"rodada": 19,
+"data": "2026-07-22",
+"mandante": "São Paulo",
+"visitante": "Athletico Paranaense",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "19456",
+"nome": "Alex Gomes Stefano",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832073",
+"rodada": 19,
+"data": "2026-07-23",
+"mandante": "Corinthians",
+"visitante": "Remo",
+"gm": "3",
+"gv": "0",
+"arbitro": {
+"id": "20746",
+"nome": "Lucas Casagrande",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "16341",
+"nome": "Charly Wendy Straub Deretti",
+"cat": "FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-07-24",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-corinthians-sp-x-remo-pa-19-rodada-do-brasileirao-serie-a-2026-23072026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "Após revisão factual de impedimento o árbitro valida o gol",
+"veredito": "sem"
+}
+]
+}
+},
+{
+"id": "832087",
+"rodada": 20,
+"data": "2026-07-25",
+"mandante": "Athletico Paranaense",
+"visitante": "Internacional",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1039",
+"nome": "Gilberto Rodrigues Castro Junior",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832082",
+"rodada": 20,
+"data": "2026-07-25",
+"mandante": "Santos",
+"visitante": "Chapecoense",
+"gm": "2",
+"gv": "2",
+"arbitro": {
+"id": "18855",
+"nome": "Fernando Antonio Mendes de Salles Nascimento Filho",
+"cat": "AB"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-07-26",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-santos-sp-x-chapecoense-sc-20-rodada-do-brasileirao-serie-a-2026-25072026",
+"lances": [
+{
+"situacao": "Erro de identidade.",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832081",
+"rodada": 20,
+"data": "2026-07-25",
+"mandante": "Vasco da Gama",
+"visitante": "Mirassol",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832088",
+"rodada": 20,
+"data": "2026-07-26",
+"mandante": "Bahia",
+"visitante": "Corinthians",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-08-10",
+"prazo": 15,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-bahia-ba-x-corinthians-sp-20-rodada-do-brasileirao-serie-a-2026-26072026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832085",
+"rodada": 20,
+"data": "2026-07-26",
+"mandante": "Cruzeiro",
+"visitante": "Botafogo",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832080",
+"rodada": 20,
+"data": "2026-07-26",
+"mandante": "Flamengo",
+"visitante": "São Paulo",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-08-10",
+"prazo": 15,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-flamengo-rj-x-sao-paulo-sp-20-rodada-do-brasileirao-serie-a-2026-26072026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832086",
+"rodada": 20,
+"data": "2026-07-26",
+"mandante": "Grêmio",
+"visitante": "Fluminense",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "1019",
+"nome": "Edina Alves Batista",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "542",
+"nome": "Rodrigo Guarizo Ferreira do Amaral",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-07-27",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-gremio-rs-x-fluminense-rj-20-rodada-do-brasileirao-serie-a-2026-26072026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832083",
+"rodada": 20,
+"data": "2026-07-26",
+"mandante": "Palmeiras",
+"visitante": "Atlético Mineiro",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "629",
+"nome": "Heber Roberto Lopes",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-07-28",
+"prazo": 2,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-palmeiras-sp-x-atletico-mineiro-mg-20-rodada-do-brasileirao-serie-a-2026-27072026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832084",
+"rodada": 20,
+"data": "2026-07-26",
+"mandante": "Red Bull Bragantino",
+"visitante": "Coritiba",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "16164",
+"nome": "Felipe Fernandes de Lima",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1049",
+"nome": "Carlos Eduardo Nunes Braga",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832089",
+"rodada": 20,
+"data": "2026-07-26",
+"mandante": "Remo",
+"visitante": "Vitória",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "1100",
+"nome": "Flavio Rodrigues de Souza",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "2395",
+"nome": "Rafael Traci",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832090",
+"rodada": 21,
+"data": "2026-07-29",
+"mandante": "Fluminense",
+"visitante": "Bahia",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14695",
+"nome": "Daiane Muniz",
+"cat": "FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832096",
+"rodada": 21,
+"data": "2026-07-29",
+"mandante": "Internacional",
+"visitante": "Flamengo",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "19842",
+"nome": "Matheus Delgado Candançan",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "962",
+"nome": "Diego Pombo Lopez",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832094",
+"rodada": 21,
+"data": "2026-07-29",
+"mandante": "Mirassol",
+"visitante": "Remo",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "14651",
+"nome": "Lucas Paulo Torezin",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "883",
+"nome": "Rodrigo Nunes de Sa",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832098",
+"rodada": 21,
+"data": "2026-07-29",
+"mandante": "Vitória",
+"visitante": "Palmeiras",
+"gm": "0",
+"gv": "4",
+"arbitro": {
+"id": "19456",
+"nome": "Alex Gomes Stefano",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-07-30",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-vitoria-ba-x-palmeiras-sp-21-rodada-do-brasileirao-serie-a-2026-29072026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "",
+"veredito": "concorda"
+},
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832093",
+"rodada": 21,
+"data": "2026-07-30",
+"mandante": "Corinthians",
+"visitante": "Athletico Paranaense",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "16354",
+"nome": "Paulo Cesar Zanovelli da Silva",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832097",
+"rodada": 21,
+"data": "2026-07-30",
+"mandante": "Coritiba",
+"visitante": "Cruzeiro",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "885",
+"nome": "Wagner do Nascimento Magalhaes",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "14960",
+"nome": "Ilbert Estevam da Silva",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832091",
+"rodada": 21,
+"data": "2026-09-16",
+"mandante": "Botafogo",
+"visitante": "Grêmio",
+"gm": "3",
+"gv": "2",
+"arbitro": {
+"id": "1019",
+"nome": "Edina Alves Batista",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1176",
+"nome": "Thiago Duarte Peixoto",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-09-18",
+"prazo": 2,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-botafogo-rj-x-gremio-rs-21-rodada-do-brasileirao-serie-a-2026-16092026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "",
+"veredito": "discorda"
+},
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832092",
+"rodada": 21,
+"data": "2026-10-02",
+"mandante": "São Paulo",
+"visitante": "Santos",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "19842",
+"nome": "Matheus Delgado Candançan",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-10-03",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-sao-paulo-sp-x-santos-sp-21-rodada-do-brasileirao-serie-a-2026-02102026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832095",
+"rodada": 21,
+"data": "2026-10-03",
+"mandante": "Atlético Mineiro",
+"visitante": "Red Bull Bragantino",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "20746",
+"nome": "Lucas Casagrande",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "16165",
+"nome": "Adriano Barros",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832099",
+"rodada": 21,
+"data": "2026-11-14",
+"mandante": "Chapecoense",
+"visitante": "Vasco da Gama",
+"gm": "0",
+"gv": "2",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1039",
+"nome": "Gilberto Rodrigues Castro Junior",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-11-16",
+"prazo": 2,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-chapecoense-sc-x-vasco-da-gama-rj-21-rodada-do-brasileirao-serie-a-2026-12112026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832101",
+"rodada": 22,
+"data": "2026-08-08",
+"mandante": "Botafogo",
+"visitante": "Fluminense",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832107",
+"rodada": 22,
+"data": "2026-08-08",
+"mandante": "Coritiba",
+"visitante": "Chapecoense",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "19463",
+"nome": "Joao Vitor Gobi",
+"cat": "AB"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-08-10",
+"prazo": 2,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-coritiba-pr-x-chapecoense-sc-22-rodada-do-brasileirao-serie-a-2026-08082026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832106",
+"rodada": 22,
+"data": "2026-08-08",
+"mandante": "Grêmio",
+"visitante": "São Paulo",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "19449",
+"nome": "Andre Luiz Skettino Policarpo Bento",
+"cat": "AB"
+},
+"var": {
+"id": "629",
+"nome": "Heber Roberto Lopes",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832109",
+"rodada": 22,
+"data": "2026-08-08",
+"mandante": "Remo",
+"visitante": "Atlético Mineiro",
+"gm": "2",
+"gv": "2",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1049",
+"nome": "Carlos Eduardo Nunes Braga",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-08-12",
+"prazo": 4,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-remo-pa-x-atletico-mineiro-mg-22-rodada-do-brasileirao-serie-a-2026-08082026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "discorda"
+}
+]
+}
+},
+{
+"id": "832108",
+"rodada": 22,
+"data": "2026-08-09",
+"mandante": "Bahia",
+"visitante": "Vasco da Gama",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1181",
+"nome": "Braulio da Silva Machado",
+"cat": "MASTER-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-08-10",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-bahia-ba-x-vasco-da-gama-rj-22-rodada-do-brasileirao-serie-a-2026-09082026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832105",
+"rodada": 22,
+"data": "2026-08-09",
+"mandante": "Cruzeiro",
+"visitante": "Mirassol",
+"gm": "3",
+"gv": "1",
+"arbitro": {
+"id": "20746",
+"nome": "Lucas Casagrande",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-08-12",
+"prazo": 3,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-cruzeiro-mg-x-mirassol-sp-22-rodada-do-brasileirao-serie-a-2026-09082026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "discorda"
+}
+]
+}
+},
+{
+"id": "832100",
+"rodada": 22,
+"data": "2026-08-09",
+"mandante": "Flamengo",
+"visitante": "Vitória",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1039",
+"nome": "Gilberto Rodrigues Castro Junior",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832103",
+"rodada": 22,
+"data": "2026-08-09",
+"mandante": "Palmeiras",
+"visitante": "Internacional",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832104",
+"rodada": 22,
+"data": "2026-08-09",
+"mandante": "Red Bull Bragantino",
+"visitante": "Corinthians",
+"gm": "0",
+"gv": "2",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832102",
+"rodada": 22,
+"data": "2026-08-09",
+"mandante": "Santos",
+"visitante": "Athletico Paranaense",
+"gm": "0",
+"gv": "2",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "962",
+"nome": "Diego Pombo Lopez",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832117",
+"rodada": 23,
+"data": "2026-08-15",
+"mandante": "Athletico Paranaense",
+"visitante": "Red Bull Bragantino",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "19456",
+"nome": "Alex Gomes Stefano",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832110",
+"rodada": 23,
+"data": "2026-08-15",
+"mandante": "Fluminense",
+"visitante": "Palmeiras",
+"gm": "3",
+"gv": "2",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832112",
+"rodada": 23,
+"data": "2026-08-15",
+"mandante": "São Paulo",
+"visitante": "Coritiba",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "16341",
+"nome": "Charly Wendy Straub Deretti",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "962",
+"nome": "Diego Pombo Lopez",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832115",
+"rodada": 23,
+"data": "2026-08-16",
+"mandante": "Atlético Mineiro",
+"visitante": "Grêmio",
+"gm": "3",
+"gv": "0",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1176",
+"nome": "Thiago Duarte Peixoto",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832119",
+"rodada": 23,
+"data": "2026-08-16",
+"mandante": "Chapecoense",
+"visitante": "Bahia",
+"gm": "3",
+"gv": "3",
+"arbitro": {
+"id": "14695",
+"nome": "Daiane Muniz",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14960",
+"nome": "Ilbert Estevam da Silva",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832113",
+"rodada": 23,
+"data": "2026-08-16",
+"mandante": "Corinthians",
+"visitante": "Cruzeiro",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832114",
+"rodada": 23,
+"data": "2026-08-16",
+"mandante": "Mirassol",
+"visitante": "Flamengo",
+"gm": "1",
+"gv": "5",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "2395",
+"nome": "Rafael Traci",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832111",
+"rodada": 23,
+"data": "2026-08-16",
+"mandante": "Vasco da Gama",
+"visitante": "Santos",
+"gm": "0",
+"gv": "3",
+"arbitro": {
+"id": "20746",
+"nome": "Lucas Casagrande",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "984",
+"nome": "Emerson de Almeida Ferreira",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832118",
+"rodada": 23,
+"data": "2026-08-16",
+"mandante": "Vitória",
+"visitante": "Botafogo",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "16354",
+"nome": "Paulo Cesar Zanovelli da Silva",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-08-18",
+"prazo": 2,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-vitoria-ba-x-botafogo-rj-23-rodada-do-brasileirao-serie-a-2026-16082026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832116",
+"rodada": 23,
+"data": "2026-08-17",
+"mandante": "Internacional",
+"visitante": "Remo",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "1019",
+"nome": "Edina Alves Batista",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1039",
+"nome": "Gilberto Rodrigues Castro Junior",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832125",
+"rodada": 24,
+"data": "2026-08-22",
+"mandante": "Cruzeiro",
+"visitante": "Flamengo",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1039",
+"nome": "Gilberto Rodrigues Castro Junior",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832120",
+"rodada": 24,
+"data": "2026-08-22",
+"mandante": "Fluminense",
+"visitante": "Remo",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "19463",
+"nome": "Joao Vitor Gobi",
+"cat": "AB"
+},
+"var": {
+"id": "984",
+"nome": "Emerson de Almeida Ferreira",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832126",
+"rodada": 24,
+"data": "2026-08-22",
+"mandante": "Internacional",
+"visitante": "Atlético Mineiro",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "20746",
+"nome": "Lucas Casagrande",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "542",
+"nome": "Rodrigo Guarizo Ferreira do Amaral",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832129",
+"rodada": 24,
+"data": "2026-08-23",
+"mandante": "Chapecoense",
+"visitante": "São Paulo",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832127",
+"rodada": 24,
+"data": "2026-08-23",
+"mandante": "Coritiba",
+"visitante": "Corinthians",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832123",
+"rodada": 24,
+"data": "2026-08-23",
+"mandante": "Palmeiras",
+"visitante": "Vasco da Gama",
+"gm": "4",
+"gv": "1",
+"arbitro": {
+"id": "1181",
+"nome": "Braulio da Silva Machado",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832124",
+"rodada": 24,
+"data": "2026-08-23",
+"mandante": "Red Bull Bragantino",
+"visitante": "Grêmio",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "16164",
+"nome": "Felipe Fernandes de Lima",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-08-24",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-red-bull-bragantino-sp-x-gremio-rs-24-rodada-do-brasileirao-serie-a-2026-23082026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832122",
+"rodada": 24,
+"data": "2026-08-23",
+"mandante": "Santos",
+"visitante": "Mirassol",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "1019",
+"nome": "Edina Alves Batista",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-08-24",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-santos-sp-x-mirassol-sp-24-rodada-do-brasileirao-serie-a-2026-23082026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832128",
+"rodada": 24,
+"data": "2026-08-23",
+"mandante": "Vitória",
+"visitante": "Bahia",
+"gm": "0",
+"gv": "2",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832121",
+"rodada": 24,
+"data": "2026-08-24",
+"mandante": "Botafogo",
+"visitante": "Athletico Paranaense",
+"gm": "2",
+"gv": "3",
+"arbitro": {
+"id": "19449",
+"nome": "Andre Luiz Skettino Policarpo Bento",
+"cat": "AB"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832135",
+"rodada": 25,
+"data": "2026-08-29",
+"mandante": "Atlético Mineiro",
+"visitante": "Vitória",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "1019",
+"nome": "Edina Alves Batista",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "16160",
+"nome": "Douglas Schwengber da Silva",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832132",
+"rodada": 25,
+"data": "2026-08-29",
+"mandante": "São Paulo",
+"visitante": "Red Bull Bragantino",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-09-01",
+"prazo": 3,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-sao-paulo-sp-x-red-bull-bragantino-sp-25-rodada-do-brasileirao-serie-a-2026-29082026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+},
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832131",
+"rodada": 25,
+"data": "2026-08-29",
+"mandante": "Vasco da Gama",
+"visitante": "Cruzeiro",
+"gm": "3",
+"gv": "1",
+"arbitro": {
+"id": "18855",
+"nome": "Fernando Antonio Mendes de Salles Nascimento Filho",
+"cat": "AB"
+},
+"var": {
+"id": "629",
+"nome": "Heber Roberto Lopes",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832137",
+"rodada": 25,
+"data": "2026-08-30",
+"mandante": "Athletico Paranaense",
+"visitante": "Fluminense",
+"gm": "3",
+"gv": "3",
+"arbitro": {
+"id": "16164",
+"nome": "Felipe Fernandes de Lima",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1176",
+"nome": "Thiago Duarte Peixoto",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-08-30",
+"prazo": 0,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-athletico-paranaense-pr-x-fluminense-rj-25-rodada-do-brasileirao-serie-a-2026-30082026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832138",
+"rodada": 25,
+"data": "2026-08-30",
+"mandante": "Bahia",
+"visitante": "Internacional",
+"gm": "3",
+"gv": "2",
+"arbitro": {
+"id": "16354",
+"nome": "Paulo Cesar Zanovelli da Silva",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832133",
+"rodada": 25,
+"data": "2026-08-30",
+"mandante": "Corinthians",
+"visitante": "Santos",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832130",
+"rodada": 25,
+"data": "2026-08-30",
+"mandante": "Flamengo",
+"visitante": "Botafogo",
+"gm": "3",
+"gv": "0",
+"arbitro": {
+"id": "19456",
+"nome": "Alex Gomes Stefano",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-08-31",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-flamengo-rj-x-botafogo-rj-25-rodada-do-brasileirao-serie-a-2026-30082026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832136",
+"rodada": 25,
+"data": "2026-08-30",
+"mandante": "Grêmio",
+"visitante": "Chapecoense",
+"gm": "3",
+"gv": "1",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1064",
+"nome": "Rodrigo Carvalhaes de Miranda",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832134",
+"rodada": 25,
+"data": "2026-08-30",
+"mandante": "Mirassol",
+"visitante": "Palmeiras",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "19463",
+"nome": "Joao Vitor Gobi",
+"cat": "AB"
+},
+"var": {
+"id": "14960",
+"nome": "Ilbert Estevam da Silva",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-09-02",
+"prazo": 3,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-mirassol-sp-x-palmeiras-sp-25-rodada-do-brasileirao-serie-a-2026-30082026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832139",
+"rodada": 25,
+"data": "2026-08-31",
+"mandante": "Remo",
+"visitante": "Coritiba",
+"gm": "2",
+"gv": "3",
+"arbitro": {
+"id": "14695",
+"nome": "Daiane Muniz",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14581",
+"nome": "Alexandre Vargas Tavares de Jesus",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832140",
+"rodada": 26,
+"data": "2026-09-05",
+"mandante": "Fluminense",
+"visitante": "Vasco da Gama",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832144",
+"rodada": 26,
+"data": "2026-09-05",
+"mandante": "Red Bull Bragantino",
+"visitante": "Bahia",
+"gm": "2",
+"gv": "3",
+"arbitro": {
+"id": "16277",
+"nome": "Maguielson Lima Barbosa",
+"cat": "AB"
+},
+"var": {
+"id": "1115",
+"nome": "Philip Georg Bennett",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832142",
+"rodada": 26,
+"data": "2026-09-05",
+"mandante": "São Paulo",
+"visitante": "Atlético Mineiro",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "1181",
+"nome": "Braulio da Silva Machado",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-09-06",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-sao-paulo-sp-x-atletico-mineiro-mg-26-rodada-do-brasileirao-serie-a-2026-05092026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832141",
+"rodada": 26,
+"data": "2026-09-06",
+"mandante": "Botafogo",
+"visitante": "Palmeiras",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1039",
+"nome": "Gilberto Rodrigues Castro Junior",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832143",
+"rodada": 26,
+"data": "2026-09-06",
+"mandante": "Corinthians",
+"visitante": "Chapecoense",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "885",
+"nome": "Wagner do Nascimento Magalhaes",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-09-07",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-corinthians-sp-x-chapecoense-sc-26-rodada-do-brasileirao-serie-a-2026-06092026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832147",
+"rodada": 26,
+"data": "2026-09-06",
+"mandante": "Coritiba",
+"visitante": "Mirassol",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "19449",
+"nome": "Andre Luiz Skettino Policarpo Bento",
+"cat": "AB"
+},
+"var": {
+"id": "17417",
+"nome": "Michel Patrick Costa Guimaraes",
+"cat": "CD"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-09-09",
+"prazo": 3,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-coritiba-pr-x-mirassol-sp-26-rodada-do-brasileirao-serie-a-2026-06092026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832145",
+"rodada": 26,
+"data": "2026-09-06",
+"mandante": "Cruzeiro",
+"visitante": "Athletico Paranaense",
+"gm": "3",
+"gv": "1",
+"arbitro": {
+"id": "14695",
+"nome": "Daiane Muniz",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832146",
+"rodada": 26,
+"data": "2026-09-06",
+"mandante": "Internacional",
+"visitante": "Santos",
+"gm": "2",
+"gv": "3",
+"arbitro": {
+"id": "19456",
+"nome": "Alex Gomes Stefano",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-09-09",
+"prazo": 3,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-internacional-rs-x-santos-sp-26-rodada-do-brasileirao-serie-a-2026-06092026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho (DOGSO)",
+"decisao": "",
+"veredito": "concorda"
+},
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832149",
+"rodada": 26,
+"data": "2026-09-06",
+"mandante": "Remo",
+"visitante": "Flamengo",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "20746",
+"nome": "Lucas Casagrande",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "629",
+"nome": "Heber Roberto Lopes",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832148",
+"rodada": 26,
+"data": "2026-09-07",
+"mandante": "Vitória",
+"visitante": "Grêmio",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "14596",
+"nome": "Savio Pereira Sampaio",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "14960",
+"nome": "Ilbert Estevam da Silva",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832158",
+"rodada": 27,
+"data": "2026-09-11",
+"mandante": "Coritiba",
+"visitante": "Athletico Paranaense",
+"gm": "3",
+"gv": "3",
+"arbitro": {
+"id": "885",
+"nome": "Wagner do Nascimento Magalhaes",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "883",
+"nome": "Rodrigo Nunes de Sa",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-09-12",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-coritiba-pr-x-athletico-paranaense-pr-27-rodada-do-brasileirao-serie-a-2026-11092026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832156",
+"rodada": 27,
+"data": "2026-09-12",
+"mandante": "Atlético Mineiro",
+"visitante": "Fluminense",
+"gm": "3",
+"gv": "1",
+"arbitro": {
+"id": "19842",
+"nome": "Matheus Delgado Candançan",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832152",
+"rodada": 27,
+"data": "2026-09-12",
+"mandante": "Botafogo",
+"visitante": "Red Bull Bragantino",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "18855",
+"nome": "Fernando Antonio Mendes de Salles Nascimento Filho",
+"cat": "AB"
+},
+"var": {
+"id": "2379",
+"nome": "Jose Ricardo Vasconcellos Laranjeira",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-09-18",
+"prazo": 6,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-botafogo-rj-x-red-bull-bragantino-sp-27-rodada-do-brasileirao-serie-a-2026-12092026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "",
+"veredito": "discorda"
+}
+]
+}
+},
+{
+"id": "832160",
+"rodada": 27,
+"data": "2026-09-12",
+"mandante": "Chapecoense",
+"visitante": "Internacional",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "1100",
+"nome": "Flavio Rodrigues de Souza",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832157",
+"rodada": 27,
+"data": "2026-09-12",
+"mandante": "Grêmio",
+"visitante": "Vasco da Gama",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1180",
+"nome": "Marcio Henrique de Gois",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832154",
+"rodada": 27,
+"data": "2026-09-12",
+"mandante": "Palmeiras",
+"visitante": "São Paulo",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-09-18",
+"prazo": 6,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-palmeiras-sp-x-sao-paulo-sp-27-rodada-do-brasileirao-serie-a-2026-12092026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832153",
+"rodada": 27,
+"data": "2026-09-12",
+"mandante": "Santos",
+"visitante": "Cruzeiro",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "629",
+"nome": "Heber Roberto Lopes",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832151",
+"rodada": 27,
+"data": "2026-09-13",
+"mandante": "Flamengo",
+"visitante": "Corinthians",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1039",
+"nome": "Gilberto Rodrigues Castro Junior",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832155",
+"rodada": 27,
+"data": "2026-09-13",
+"mandante": "Mirassol",
+"visitante": "Vitória",
+"gm": "2",
+"gv": "2",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-09-18",
+"prazo": 5,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-mirassol-sp-x-vitoria-ba-28-rodada-do-brasileirao-serie-a-2026-13092026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832159",
+"rodada": 27,
+"data": "2026-09-14",
+"mandante": "Bahia",
+"visitante": "Remo",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "16160",
+"nome": "Douglas Schwengber da Silva",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832166",
+"rodada": 28,
+"data": "2026-09-19",
+"mandante": "Atlético Mineiro",
+"visitante": "Chapecoense",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14581",
+"nome": "Alexandre Vargas Tavares de Jesus",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832165",
+"rodada": 28,
+"data": "2026-09-19",
+"mandante": "Mirassol",
+"visitante": "Botafogo",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "16164",
+"nome": "Felipe Fernandes de Lima",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832170",
+"rodada": 28,
+"data": "2026-09-19",
+"mandante": "Remo",
+"visitante": "Santos",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "962",
+"nome": "Diego Pombo Lopez",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832163",
+"rodada": 28,
+"data": "2026-09-19",
+"mandante": "São Paulo",
+"visitante": "Internacional",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "883",
+"nome": "Rodrigo Nunes de Sa",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832162",
+"rodada": 28,
+"data": "2026-09-19",
+"mandante": "Vasco da Gama",
+"visitante": "Coritiba",
+"gm": "5",
+"gv": "0",
+"arbitro": {
+"id": "1181",
+"nome": "Braulio da Silva Machado",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832168",
+"rodada": 28,
+"data": "2026-09-20",
+"mandante": "Athletico Paranaense",
+"visitante": "Bahia",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1180",
+"nome": "Marcio Henrique de Gois",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832164",
+"rodada": 28,
+"data": "2026-09-20",
+"mandante": "Corinthians",
+"visitante": "Fluminense",
+"gm": "1",
+"gv": "3",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-09-21",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-corinthians-sp-x-fluminense-rj-28-rodada-do-brasileirao-serie-a-2026-20092026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832161",
+"rodada": 28,
+"data": "2026-09-20",
+"mandante": "Flamengo",
+"visitante": "Red Bull Bragantino",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832167",
+"rodada": 28,
+"data": "2026-09-20",
+"mandante": "Grêmio",
+"visitante": "Palmeiras",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "16354",
+"nome": "Paulo Cesar Zanovelli da Silva",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832169",
+"rodada": 28,
+"data": "2026-09-20",
+"mandante": "Vitória",
+"visitante": "Cruzeiro",
+"gm": "1",
+"gv": "3",
+"arbitro": {
+"id": "19842",
+"nome": "Matheus Delgado Candançan",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14695",
+"nome": "Daiane Muniz",
+"cat": "FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832172",
+"rodada": 29,
+"data": "2026-10-07",
+"mandante": "Botafogo",
+"visitante": "Vasco da Gama",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "542",
+"nome": "Rodrigo Guarizo Ferreira do Amaral",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-10-08",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-botafogo-rj-x-vasco-da-gama-rj-29-rodada-do-brasileirao-serie-a-2026-07102026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+},
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832176",
+"rodada": 29,
+"data": "2026-10-07",
+"mandante": "Cruzeiro",
+"visitante": "São Paulo",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "2395",
+"nome": "Rafael Traci",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832177",
+"rodada": 29,
+"data": "2026-10-07",
+"mandante": "Internacional",
+"visitante": "Corinthians",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "16164",
+"nome": "Felipe Fernandes de Lima",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832175",
+"rodada": 29,
+"data": "2026-10-07",
+"mandante": "Red Bull Bragantino",
+"visitante": "Mirassol",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1039",
+"nome": "Gilberto Rodrigues Castro Junior",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832180",
+"rodada": 29,
+"data": "2026-10-07",
+"mandante": "Remo",
+"visitante": "Grêmio",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832179",
+"rodada": 29,
+"data": "2026-10-07",
+"mandante": "Vitória",
+"visitante": "Chapecoense",
+"gm": "4",
+"gv": "0",
+"arbitro": {
+"id": "1019",
+"nome": "Edina Alves Batista",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832178",
+"rodada": 29,
+"data": "2026-10-08",
+"mandante": "Athletico Paranaense",
+"visitante": "Atlético Mineiro",
+"gm": "2",
+"gv": "2",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1052",
+"nome": "Vinicius Furlan",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-10-09",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-athletico-paranaense-pr-x-atletico-mineiro-mg-29-rodada-do-brasileirao-serie-a-2026-08102026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832171",
+"rodada": 29,
+"data": "2026-10-08",
+"mandante": "Fluminense",
+"visitante": "Coritiba",
+"gm": "4",
+"gv": "0",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "984",
+"nome": "Emerson de Almeida Ferreira",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832174",
+"rodada": 29,
+"data": "2026-10-08",
+"mandante": "Palmeiras",
+"visitante": "Bahia",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "1181",
+"nome": "Braulio da Silva Machado",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "629",
+"nome": "Heber Roberto Lopes",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832173",
+"rodada": 29,
+"data": "2026-10-08",
+"mandante": "Santos",
+"visitante": "Flamengo",
+"gm": "2",
+"gv": "2",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-10-09",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-santos-sp-x-flamengo-rj-29-rodada-do-brasileirao-serie-a-2026-08102026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal e um possível cartão vermelho",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832183",
+"rodada": 30,
+"data": "2026-10-10",
+"mandante": "São Paulo",
+"visitante": "Vitória",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "1181",
+"nome": "Braulio da Silva Machado",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832182",
+"rodada": 30,
+"data": "2026-10-10",
+"mandante": "Vasco da Gama",
+"visitante": "Remo",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "16354",
+"nome": "Paulo Cesar Zanovelli da Silva",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1176",
+"nome": "Thiago Duarte Peixoto",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832186",
+"rodada": 30,
+"data": "2026-10-11",
+"mandante": "Atlético Mineiro",
+"visitante": "Santos",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "19456",
+"nome": "Alex Gomes Stefano",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832189",
+"rodada": 30,
+"data": "2026-10-11",
+"mandante": "Bahia",
+"visitante": "Mirassol",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "16160",
+"nome": "Douglas Schwengber da Silva",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-10-15",
+"prazo": 4,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-bahia-ba-x-mirassol-sp-30-rodada-do-brasileirao-serie-a-2026-11102026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+},
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+},
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832181",
+"rodada": 30,
+"data": "2026-10-11",
+"mandante": "Flamengo",
+"visitante": "Fluminense",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832187",
+"rodada": 30,
+"data": "2026-10-11",
+"mandante": "Grêmio",
+"visitante": "Internacional",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832184",
+"rodada": 30,
+"data": "2026-10-11",
+"mandante": "Palmeiras",
+"visitante": "Corinthians",
+"gm": "4",
+"gv": "1",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832190",
+"rodada": 30,
+"data": "2026-10-12",
+"mandante": "Chapecoense",
+"visitante": "Athletico Paranaense",
+"gm": "1",
+"gv": "4",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "542",
+"nome": "Rodrigo Guarizo Ferreira do Amaral",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832188",
+"rodada": 30,
+"data": "2026-10-12",
+"mandante": "Coritiba",
+"visitante": "Botafogo",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "19842",
+"nome": "Matheus Delgado Candançan",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1039",
+"nome": "Gilberto Rodrigues Castro Junior",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-10-22",
+"prazo": 10,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-coritiba-pr-x-botafogo-rj-30-rodada-do-brasileirao-serie-a-2026-12102026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832185",
+"rodada": 30,
+"data": "2026-10-12",
+"mandante": "Red Bull Bragantino",
+"visitante": "Cruzeiro",
+"gm": "4",
+"gv": "2",
+"arbitro": {
+"id": "14596",
+"nome": "Savio Pereira Sampaio",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832195",
+"rodada": 31,
+"data": "2026-10-16",
+"mandante": "Mirassol",
+"visitante": "Internacional",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832198",
+"rodada": 31,
+"data": "2026-10-17",
+"mandante": "Athletico Paranaense",
+"visitante": "Palmeiras",
+"gm": "0",
+"gv": "2",
+"arbitro": {
+"id": "16354",
+"nome": "Paulo Cesar Zanovelli da Silva",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832196",
+"rodada": 31,
+"data": "2026-10-17",
+"mandante": "Atlético Mineiro",
+"visitante": "Coritiba",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832192",
+"rodada": 31,
+"data": "2026-10-17",
+"mandante": "Botafogo",
+"visitante": "Chapecoense",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1176",
+"nome": "Thiago Duarte Peixoto",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832193",
+"rodada": 31,
+"data": "2026-10-17",
+"mandante": "São Paulo",
+"visitante": "Vasco da Gama",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "18855",
+"nome": "Fernando Antonio Mendes de Salles Nascimento Filho",
+"cat": "AB"
+},
+"var": {
+"id": "629",
+"nome": "Heber Roberto Lopes",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832199",
+"rodada": 31,
+"data": "2026-10-18",
+"mandante": "Bahia",
+"visitante": "Flamengo",
+"gm": "0",
+"gv": "3",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832191",
+"rodada": 31,
+"data": "2026-10-18",
+"mandante": "Fluminense",
+"visitante": "Santos",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832197",
+"rodada": 31,
+"data": "2026-10-18",
+"mandante": "Grêmio",
+"visitante": "Cruzeiro",
+"gm": "2",
+"gv": "4",
+"arbitro": {
+"id": "19463",
+"nome": "Joao Vitor Gobi",
+"cat": "AB"
+},
+"var": {
+"id": "542",
+"nome": "Rodrigo Guarizo Ferreira do Amaral",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832200",
+"rodada": 31,
+"data": "2026-10-18",
+"mandante": "Remo",
+"visitante": "Red Bull Bragantino",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "19456",
+"nome": "Alex Gomes Stefano",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-10-19",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-remo-pa-x-red-bull-bragantino-sp-31-rodada-do-brasileirao-serie-a-2026-18102026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832194",
+"rodada": 31,
+"data": "2026-10-19",
+"mandante": "Corinthians",
+"visitante": "Vitória",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "14596",
+"nome": "Savio Pereira Sampaio",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-10-23",
+"prazo": 4,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-corinthians-sp-x-vitoria-ba-31-rodada-do-brasileirao-serie-a-2026-19102026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+},
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832206",
+"rodada": 32,
+"data": "2026-10-23",
+"mandante": "Cruzeiro",
+"visitante": "Remo",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1039",
+"nome": "Gilberto Rodrigues Castro Junior",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832210",
+"rodada": 32,
+"data": "2026-10-24",
+"mandante": "Chapecoense",
+"visitante": "Fluminense",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1052",
+"nome": "Vinicius Furlan",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832207",
+"rodada": 32,
+"data": "2026-10-24",
+"mandante": "Internacional",
+"visitante": "Botafogo",
+"gm": "3",
+"gv": "0",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "984",
+"nome": "Emerson de Almeida Ferreira",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832205",
+"rodada": 32,
+"data": "2026-10-24",
+"mandante": "Mirassol",
+"visitante": "São Paulo",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "20746",
+"nome": "Lucas Casagrande",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "542",
+"nome": "Rodrigo Guarizo Ferreira do Amaral",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832204",
+"rodada": 32,
+"data": "2026-10-24",
+"mandante": "Palmeiras",
+"visitante": "Red Bull Bragantino",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "1181",
+"nome": "Braulio da Silva Machado",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-10-30",
+"prazo": 6,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-palmeiras-sp-x-red-bull-bragantino-sp-32-rodada-do-brasileirao-serie-a-2026-24102026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+},
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832203",
+"rodada": 32,
+"data": "2026-10-24",
+"mandante": "Santos",
+"visitante": "Bahia",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "14596",
+"nome": "Savio Pereira Sampaio",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-10-26",
+"prazo": 2,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-santos-sp-x-bahia-ba-32-rodada-do-brasileirao-serie-a-2026-24102026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832202",
+"rodada": 32,
+"data": "2026-10-24",
+"mandante": "Vasco da Gama",
+"visitante": "Corinthians",
+"gm": "3",
+"gv": "2",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832209",
+"rodada": 32,
+"data": "2026-10-24",
+"mandante": "Vitória",
+"visitante": "Athletico Paranaense",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "19449",
+"nome": "Andre Luiz Skettino Policarpo Bento",
+"cat": "AB"
+},
+"var": {
+"id": "16160",
+"nome": "Douglas Schwengber da Silva",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-10-26",
+"prazo": 2,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-vitoria-ba-x-athletico-paranaense-pr-32-rodada-do-brasileirao-serie-a-2026-24102026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832208",
+"rodada": 32,
+"data": "2026-10-26",
+"mandante": "Coritiba",
+"visitante": "Grêmio",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832201",
+"rodada": 32,
+"data": "2026-10-26",
+"mandante": "Flamengo",
+"visitante": "Atlético Mineiro",
+"gm": "3",
+"gv": "2",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832219",
+"rodada": 33,
+"data": "2026-10-28",
+"mandante": "Bahia",
+"visitante": "São Paulo",
+"gm": "3",
+"gv": "2",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1039",
+"nome": "Gilberto Rodrigues Castro Junior",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832211",
+"rodada": 33,
+"data": "2026-10-28",
+"mandante": "Fluminense",
+"visitante": "Internacional",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "20746",
+"nome": "Lucas Casagrande",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "629",
+"nome": "Heber Roberto Lopes",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832215",
+"rodada": 33,
+"data": "2026-10-28",
+"mandante": "Red Bull Bragantino",
+"visitante": "Chapecoense",
+"gm": "3",
+"gv": "0",
+"arbitro": {
+"id": "885",
+"nome": "Wagner do Nascimento Magalhaes",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "17417",
+"nome": "Michel Patrick Costa Guimaraes",
+"cat": "CD"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832220",
+"rodada": 33,
+"data": "2026-10-28",
+"mandante": "Remo",
+"visitante": "Botafogo",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "14651",
+"nome": "Lucas Paulo Torezin",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832213",
+"rodada": 33,
+"data": "2026-10-28",
+"mandante": "Santos",
+"visitante": "Palmeiras",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "1100",
+"nome": "Flavio Rodrigues de Souza",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832216",
+"rodada": 33,
+"data": "2026-10-29",
+"mandante": "Atlético Mineiro",
+"visitante": "Cruzeiro",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "2395",
+"nome": "Rafael Traci",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832217",
+"rodada": 33,
+"data": "2026-10-29",
+"mandante": "Grêmio",
+"visitante": "Athletico Paranaense",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "19456",
+"nome": "Alex Gomes Stefano",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832212",
+"rodada": 33,
+"data": "2026-10-29",
+"mandante": "Vasco da Gama",
+"visitante": "Flamengo",
+"gm": "1",
+"gv": "4",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832214",
+"rodada": 33,
+"data": "2026-10-30",
+"mandante": "Corinthians",
+"visitante": "Mirassol",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "19842",
+"nome": "Matheus Delgado Candançan",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1173",
+"nome": "Jose Claudio Rocha Filho",
+"cat": "VAR-MASTER"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-11-05",
+"prazo": 6,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-corinthians-sp-x-mirassol-sp-33-rodada-do-brasileirao-serie-a-2026-30102026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832218",
+"rodada": 33,
+"data": "2026-10-31",
+"mandante": "Coritiba",
+"visitante": "Vitória",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "14984",
+"nome": "Jonathan Benkenstein Pinheiro",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "16165",
+"nome": "Adriano Barros",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832225",
+"rodada": 34,
+"data": "2026-11-02",
+"mandante": "Red Bull Bragantino",
+"visitante": "Santos",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "1019",
+"nome": "Edina Alves Batista",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "542",
+"nome": "Rodrigo Guarizo Ferreira do Amaral",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832230",
+"rodada": 34,
+"data": "2026-11-03",
+"mandante": "Chapecoense",
+"visitante": "Mirassol",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "14651",
+"nome": "Lucas Paulo Torezin",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "16165",
+"nome": "Adriano Barros",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-11-05",
+"prazo": 2,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-chapecoense-sc-x-mirassol-sp-34-rodada-do-brasileirao-serie-a-2026-03112026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+},
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832227",
+"rodada": 34,
+"data": "2026-11-03",
+"mandante": "Internacional",
+"visitante": "Coritiba",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "18855",
+"nome": "Fernando Antonio Mendes de Salles Nascimento Filho",
+"cat": "AB"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-11-05",
+"prazo": 2,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-internacional-rs-x-coritiba-pr-34-rodada-do-brasileirao-serie-a-2026-03112026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832228",
+"rodada": 34,
+"data": "2026-11-04",
+"mandante": "Athletico Paranaense",
+"visitante": "Vasco da Gama",
+"gm": "1",
+"gv": "3",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832222",
+"rodada": 34,
+"data": "2026-11-04",
+"mandante": "Botafogo",
+"visitante": "Atlético Mineiro",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "20746",
+"nome": "Lucas Casagrande",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "16160",
+"nome": "Douglas Schwengber da Silva",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832221",
+"rodada": 34,
+"data": "2026-11-04",
+"mandante": "Flamengo",
+"visitante": "Grêmio",
+"gm": "3",
+"gv": "1",
+"arbitro": {
+"id": "16354",
+"nome": "Paulo Cesar Zanovelli da Silva",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "16341",
+"nome": "Charly Wendy Straub Deretti",
+"cat": "FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832223",
+"rodada": 34,
+"data": "2026-11-04",
+"mandante": "São Paulo",
+"visitante": "Corinthians",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14695",
+"nome": "Daiane Muniz",
+"cat": "FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-11-05",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-sao-paulo-sp-x-corinthians-sp-34-rodada-do-brasileirao-serie-a-2026-04112026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832226",
+"rodada": 34,
+"data": "2026-11-05",
+"mandante": "Cruzeiro",
+"visitante": "Bahia",
+"gm": "3",
+"gv": "2",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-11-11",
+"prazo": 6,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-cruzeiro-mg-x-bahia-ba-34-rodada-do-brasileirao-serie-a-2026-05112026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832224",
+"rodada": 34,
+"data": "2026-11-05",
+"mandante": "Palmeiras",
+"visitante": "Remo",
+"gm": "6",
+"gv": "1",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "962",
+"nome": "Diego Pombo Lopez",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-11-06",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-palmeiras-sp-x-remo-pa-34-rodada-do-brasileirao-serie-a-2026-05112026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832229",
+"rodada": 34,
+"data": "2026-11-06",
+"mandante": "Vitória",
+"visitante": "Fluminense",
+"gm": "0",
+"gv": "3",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "2395",
+"nome": "Rafael Traci",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832235",
+"rodada": 35,
+"data": "2026-11-14",
+"mandante": "Mirassol",
+"visitante": "Atlético Mineiro",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "14596",
+"nome": "Savio Pereira Sampaio",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832234",
+"rodada": 35,
+"data": "2026-11-18",
+"mandante": "Corinthians",
+"visitante": "Botafogo",
+"gm": "4",
+"gv": "0",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832238",
+"rodada": 35,
+"data": "2026-11-18",
+"mandante": "Coritiba",
+"visitante": "Santos",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "1181",
+"nome": "Braulio da Silva Machado",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-11-19",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-coritiba-pr-x-santos-sp-35-rodada-do-brasileirao-serie-a-2026-18112026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832236",
+"rodada": 35,
+"data": "2026-11-18",
+"mandante": "Cruzeiro",
+"visitante": "Palmeiras",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "629",
+"nome": "Heber Roberto Lopes",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832231",
+"rodada": 35,
+"data": "2026-11-18",
+"mandante": "Flamengo",
+"visitante": "Athletico Paranaense",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832237",
+"rodada": 35,
+"data": "2026-11-18",
+"mandante": "Grêmio",
+"visitante": "Bahia",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "2395",
+"nome": "Rafael Traci",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832240",
+"rodada": 35,
+"data": "2026-11-18",
+"mandante": "Remo",
+"visitante": "Chapecoense",
+"gm": "2",
+"gv": "0",
+"arbitro": {
+"id": "19456",
+"nome": "Alex Gomes Stefano",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "17431",
+"nome": "Paulo Renato Moreira da Silva Coelho",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-11-19",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-remo-pa-x-chapecoense-sc-35-rodada-do-brasileirao-serie-a-2026-18112026",
+"lances": [
+{
+"situacao": "Revisão de um possível pênalti",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832233",
+"rodada": 35,
+"data": "2026-11-19",
+"mandante": "São Paulo",
+"visitante": "Fluminense",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "20746",
+"nome": "Lucas Casagrande",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832232",
+"rodada": 35,
+"data": "2026-11-19",
+"mandante": "Vasco da Gama",
+"visitante": "Internacional",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "16354",
+"nome": "Paulo Cesar Zanovelli da Silva",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "984",
+"nome": "Emerson de Almeida Ferreira",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832239",
+"rodada": 35,
+"data": "2026-11-19",
+"mandante": "Vitória",
+"visitante": "Red Bull Bragantino",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-11-20",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-vitoria-ba-x-red-bull-bragantino-sp-35-rodada-do-brasileirao-serie-a-2026-19112026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832249",
+"rodada": 36,
+"data": "2026-11-21",
+"mandante": "Bahia",
+"visitante": "Coritiba",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "14596",
+"nome": "Savio Pereira Sampaio",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "16165",
+"nome": "Adriano Barros",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832250",
+"rodada": 36,
+"data": "2026-11-21",
+"mandante": "Chapecoense",
+"visitante": "Cruzeiro",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "1048",
+"nome": "Raphael Claus",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1176",
+"nome": "Thiago Duarte Peixoto",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832244",
+"rodada": 36,
+"data": "2026-11-21",
+"mandante": "Palmeiras",
+"visitante": "Flamengo",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "16341",
+"nome": "Charly Wendy Straub Deretti",
+"cat": "FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832248",
+"rodada": 36,
+"data": "2026-11-22",
+"mandante": "Athletico Paranaense",
+"visitante": "Remo",
+"gm": "4",
+"gv": "2",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1300",
+"nome": "Rodrigo D Alonso Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832241",
+"rodada": 36,
+"data": "2026-11-22",
+"mandante": "Fluminense",
+"visitante": "Mirassol",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "18855",
+"nome": "Fernando Antonio Mendes de Salles Nascimento Filho",
+"cat": "AB"
+},
+"var": {
+"id": "2395",
+"nome": "Rafael Traci",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832245",
+"rodada": 36,
+"data": "2026-11-22",
+"mandante": "Red Bull Bragantino",
+"visitante": "Vasco da Gama",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "1181",
+"nome": "Braulio da Silva Machado",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "14954",
+"nome": "Marco Aurelio Augusto Fazekas Ferreira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-11-24",
+"prazo": 2,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-red-bull-bragantino-sp-x-vasco-da-gama-rj-36-rodada-do-brasileirao-serie-a-2026-22112026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "",
+"veredito": "discorda"
+}
+]
+}
+},
+{
+"id": "832242",
+"rodada": 36,
+"data": "2026-11-23",
+"mandante": "Botafogo",
+"visitante": "São Paulo",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "19449",
+"nome": "Andre Luiz Skettino Policarpo Bento",
+"cat": "AB"
+},
+"var": {
+"id": "984",
+"nome": "Emerson de Almeida Ferreira",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-11-24",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-botafogo-rj-x-sao-paulo-sp-36-rodada-do-brasileirao-serie-a-2026-23112026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832247",
+"rodada": 36,
+"data": "2026-11-23",
+"mandante": "Internacional",
+"visitante": "Vitória",
+"gm": "2",
+"gv": "5",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-11-24",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-internacional-rs-x-vitoria-ba-36-rodada-do-brasileirao-serie-a-2026-23112026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832243",
+"rodada": 36,
+"data": "2026-11-23",
+"mandante": "Santos",
+"visitante": "Grêmio",
+"gm": "0",
+"gv": "2",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-11-24",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-santos-sp-x-gremio-rs-36-rodada-do-brasileirao-serie-a-2026-23112026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "discorda"
+}
+]
+}
+},
+{
+"id": "832246",
+"rodada": 36,
+"data": "2026-11-25",
+"mandante": "Atlético Mineiro",
+"visitante": "Corinthians",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "1181",
+"nome": "Braulio da Silva Machado",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "1039",
+"nome": "Gilberto Rodrigues Castro Junior",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-11-27",
+"prazo": 2,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-atletico-mineiro-mg-x-corinthinas-sp-36-rodada-do-brasileirao-serie-a-2026-25112026",
+"lances": [
+{
+"situacao": "Revisão de um possível cartão vermelho",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832260",
+"rodada": 37,
+"data": "2026-11-24",
+"mandante": "Chapecoense",
+"visitante": "Palmeiras",
+"gm": "3",
+"gv": "0",
+"arbitro": {
+"id": "20746",
+"nome": "Lucas Casagrande",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-11-25",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-chapecoense-sc-x-palmeiras-rs-37-rodada-do-brasileirao-serie-a-2026-24112026",
+"lances": [
+{
+"situacao": "Erro de identidade",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832253",
+"rodada": 37,
+"data": "2026-11-26",
+"mandante": "São Paulo",
+"visitante": "Remo",
+"gm": "3",
+"gv": "1",
+"arbitro": {
+"id": "1308",
+"nome": "Bruno Arleu de Araujo",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-11-27",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-sao-paulo-sp-x-remo-pa-37-rodada-do-brasileirao-serie-a-2026-26112026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832251",
+"rodada": 37,
+"data": "2026-11-27",
+"mandante": "Fluminense",
+"visitante": "Cruzeiro",
+"gm": "0",
+"gv": "1",
+"arbitro": {
+"id": "19842",
+"nome": "Matheus Delgado Candançan",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1100",
+"nome": "Flavio Rodrigues de Souza",
+"cat": "FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832252",
+"rodada": 37,
+"data": "2026-11-28",
+"mandante": "Botafogo",
+"visitante": "Bahia",
+"gm": "1",
+"gv": "2",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1039",
+"nome": "Gilberto Rodrigues Castro Junior",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-11-29",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-botafogo-rj-x-bahia-ba-37-rodada-do-brasileirao-serie-a-2026-28112026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832256",
+"rodada": 37,
+"data": "2026-11-29",
+"mandante": "Atlético Mineiro",
+"visitante": "Vasco da Gama",
+"gm": "0",
+"gv": "2",
+"arbitro": {
+"id": "19840",
+"nome": "Rafael Rodrigo Klein",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "18902",
+"nome": "Elizabete Esmeralda Cordeiro dos Santos Gomes",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832254",
+"rodada": 37,
+"data": "2026-11-29",
+"mandante": "Corinthians",
+"visitante": "Grêmio",
+"gm": "3",
+"gv": "1",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832258",
+"rodada": 37,
+"data": "2026-11-29",
+"mandante": "Coritiba",
+"visitante": "Flamengo",
+"gm": "2",
+"gv": "2",
+"arbitro": {
+"id": "18855",
+"nome": "Fernando Antonio Mendes de Salles Nascimento Filho",
+"cat": "AB"
+},
+"var": {
+"id": "962",
+"nome": "Diego Pombo Lopez",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-11-30",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-coritiba-pr-x-flamengo-rj-37-rodada-do-brasileirao-serie-a-2026-29112026",
+"lances": [
+{
+"situacao": "Revisão de um possível penal",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832257",
+"rodada": 37,
+"data": "2026-11-29",
+"mandante": "Internacional",
+"visitante": "Red Bull Bragantino",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832255",
+"rodada": 37,
+"data": "2026-11-29",
+"mandante": "Mirassol",
+"visitante": "Athletico Paranaense",
+"gm": "3",
+"gv": "0",
+"arbitro": {
+"id": "14596",
+"nome": "Savio Pereira Sampaio",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "16341",
+"nome": "Charly Wendy Straub Deretti",
+"cat": "FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832259",
+"rodada": 37,
+"data": "2026-11-29",
+"mandante": "Vitória",
+"visitante": "Santos",
+"gm": "2",
+"gv": "3",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "629",
+"nome": "Heber Roberto Lopes",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832268",
+"rodada": 38,
+"data": "2026-12-02",
+"mandante": "Athletico Paranaense",
+"visitante": "São Paulo",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "112",
+"nome": "Wilton Pereira Sampaio",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1128",
+"nome": "Pablo Ramon Goncalves Pinheiro",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832269",
+"rodada": 38,
+"data": "2026-12-02",
+"mandante": "Bahia",
+"visitante": "Atlético Mineiro",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "866",
+"nome": "Anderson Daronco",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14582",
+"nome": "Daniel Nobre Bins",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": {
+"publicado": "2026-12-03",
+"prazo": 1,
+"link": "https://www.cbf.com.br/a-cbf/noticias/analise-do-var/a/analise-do-var-bahia-ba-x-atletico-mineiro-mg-38-rodada-do-brasileirao-serie-a-2026-02122026",
+"lances": [
+{
+"situacao": "Revisão de gol",
+"decisao": "",
+"veredito": "concorda"
+}
+]
+}
+},
+{
+"id": "832266",
+"rodada": 38,
+"data": "2026-12-02",
+"mandante": "Cruzeiro",
+"visitante": "Internacional",
+"gm": "3",
+"gv": "2",
+"arbitro": {
+"id": "17017",
+"nome": "Davi De Oliveira Lacerda",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "781",
+"nome": "Wagner Reway",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832261",
+"rodada": 38,
+"data": "2026-12-02",
+"mandante": "Flamengo",
+"visitante": "Chapecoense",
+"gm": "0",
+"gv": "0",
+"arbitro": {
+"id": "1019",
+"nome": "Edina Alves Batista",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "14678",
+"nome": "Adeli Mara Monteiro",
+"cat": "FEM"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832267",
+"rodada": 38,
+"data": "2026-12-02",
+"mandante": "Grêmio",
+"visitante": "Mirassol",
+"gm": "1",
+"gv": "0",
+"arbitro": {
+"id": "16181",
+"nome": "Ramon Abatti Abel",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "2395",
+"nome": "Rafael Traci",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832264",
+"rodada": 38,
+"data": "2026-12-02",
+"mandante": "Palmeiras",
+"visitante": "Coritiba",
+"gm": "1",
+"gv": "1",
+"arbitro": {
+"id": "16341",
+"nome": "Charly Wendy Straub Deretti",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "16153",
+"nome": "Vinicius Gomes do Amaral",
+"cat": "AB"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832265",
+"rodada": 38,
+"data": "2026-12-02",
+"mandante": "Red Bull Bragantino",
+"visitante": "Fluminense",
+"gm": "2",
+"gv": "1",
+"arbitro": {
+"id": "20746",
+"nome": "Lucas Casagrande",
+"cat": "AB-PRO"
+},
+"var": {
+"id": "962",
+"nome": "Diego Pombo Lopez",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832270",
+"rodada": 38,
+"data": "2026-12-02",
+"mandante": "Remo",
+"visitante": "Corinthians",
+"gm": "0",
+"gv": "3",
+"arbitro": {
+"id": "16354",
+"nome": "Paulo Cesar Zanovelli da Silva",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "629",
+"nome": "Heber Roberto Lopes",
+"cat": "MASTER"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832263",
+"rodada": 38,
+"data": "2026-12-02",
+"mandante": "Santos",
+"visitante": "Botafogo",
+"gm": "4",
+"gv": "0",
+"arbitro": {
+"id": "16458",
+"nome": "Rodrigo Jose Pereira de Lima",
+"cat": "FIFA-PRO"
+},
+"var": {
+"id": "1299",
+"nome": "Rodolpho Toski Marques",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+},
+{
+"id": "832262",
+"rodada": 38,
+"data": "2026-12-02",
+"mandante": "Vasco da Gama",
+"visitante": "Vitória",
+"gm": "3",
+"gv": "0",
+"arbitro": {
+"id": "14596",
+"nome": "Savio Pereira Sampaio",
+"cat": "MASTER-PRO"
+},
+"var": {
+"id": "1316",
+"nome": "Caio Max Augusto Vieira",
+"cat": "VAR-FIFA-PRO"
+},
+"gestao": "ricci",
+"analise": null
+}
+]
+}
