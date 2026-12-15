@@ -28,6 +28,6 @@ python scripts/monta_site.py modelos/observatorio.html dados/jogos.json dados/co
 ## Regras
 
 - Recorte: Série A masculina de 2026. Publicações rotuladas como Série A com jogos de outras divisões ficam de fora.
-- Gestão: jogos até 8/6/2026 são da gestão de Rodrigo Cintra; a partir de 9/6, de Marcos Ricci.
+- Gestão: jogos até 8/6/2026 são da gestão de Rodrigo Cintra; a partir de 9/6, de Sandro Meira Ricci.
 - Prazo: dias entre a data do jogo e a data de publicação no CMS da CBF.
 - O que a Comissão diz em cada lance: "endossa o VAR", "aponta erro do VAR" ou "sem avaliação", conforme o texto da publicação. Casos ambíguos foram lidos à mão (lista em `analise_var.py`).

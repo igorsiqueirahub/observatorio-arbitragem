@@ -100,7 +100,7 @@ footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);paddin
 <section>
   <h2>Quantas explicações por rodada</h2>
   <p class="sub">Jogos de cada rodada que ganharam uma publicação Análise do VAR. A cor indica a gestão da Comissão de Arbitragem na data do jogo.</p>
-  <div class="legend"><span><i class="sw" style="background:var(--cin)"></i>Rodrigo Cintra (até 8/6)</span><span><i class="sw" style="background:var(--ric)"></i>Marcos Ricci (a partir de 9/6)</span></div>
+  <div class="legend"><span><i class="sw" style="background:var(--cin)"></i>Rodrigo Cintra (até 8/6)</span><span><i class="sw" style="background:var(--ric)"></i>Sandro Meira Ricci (a partir de 9/6)</span></div>
   <div class="chart card" id="c-rodadas"><div class="tip"></div></div>
   <details><summary>Ver como tabela</summary><div class="tbl-wrap" style="max-height:320px;margin-top:8px"><table id="t-rodadas"></table></div></details>
 </section>
@@ -201,7 +201,7 @@ function tipOff(box){box.querySelector(".tip").style.opacity=0}
 
 /* gestões */
 (function(){
-  const g=[["cintra","Rodrigo Cintra","jogos até 8 de junho"],["ricci","Marcos Ricci","jogos a partir de 9 de junho"]];
+  const g=[["cintra","Rodrigo Cintra","jogos até 8 de junho"],["ricci","Sandro Meira Ricci","jogos a partir de 9 de junho"]];
   document.getElementById("gestoes").innerHTML=g.map(([k,n,p])=>{const js=J.filter(j=>j.gestao===k),c=js.filter(j=>j.analise),ls=c.flatMap(j=>j.analise.lances),pz=c.map(j=>j.analise.prazo).filter(x=>x!=null);
     const disc=ls.filter(l=>l.veredito==="discorda").length;
     return `<div class="card per" style="--c:var(--${k==="ricci"?"ric":"cin"})"><div class="who"><i class="sw" style="background:var(--c)"></i>${n} · ${p}</div><div class="big">${pct(c.length,js.length)}%<small>dos jogos com análise</small></div><dl><dt>Jogos no período</dt><dd>${js.length}</dd><dt>Jogos com análise</dt><dd>${c.length}</dd><dt>Lances explicados</dt><dd>${ls.length}</dd><dt>Prazo mediano</dt><dd>${med(pz)??"-"} dia(s)</dd><dt>Lances em que a Comissão aponta erro do VAR</dt><dd>${disc}</dd></dl></div>`}).join("");

@@ -14,7 +14,7 @@ import os
 import sys
 
 raw, analises_p, saida = sys.argv[1:4]
-TROCA = dt.date(2026, 6, 9)  # Rodrigo Cintra sai, Marcos Ricci assume a Comissão de Arbitragem
+TROCA = dt.date(2026, 6, 9)  # Rodrigo Cintra sai, Sandro Meira Ricci assume a Comissão de Arbitragem
 NOME = {"Coritiba SAF": "Coritiba", "Santos FC": "Santos", "Vasco da Gama Saf": "Vasco da Gama"}
 nome = lambda s: NOME.get(s.strip(), s.strip())
 
