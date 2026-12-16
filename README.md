@@ -1,6 +1,6 @@
 # O que a CBF explica
 
-Protótipo do observatório da comunicação da arbitragem, ligado ao projeto de mestrado de Igor Siqueira (FGV ECMI). Acompanha a regra que define o que a CBF explica sobre a arbitragem, como ela mudou entre 2025 e 2026 e o que deixa de fora, a partir das publicações "Análise do VAR" da Série A masculina de 2026. O total de 380 jogos não é base para medir omissão: a CBF declara publicar só lances com revisão, e o número de jogos com revisão ainda não foi levantado.
+Protótipo do observatório da comunicação da arbitragem, projeto independente de Igor Siqueira. Acompanha a regra que define o que a CBF explica sobre a arbitragem, como ela mudou entre 2025 e 2026 e o que deixa de fora, a partir das publicações "Análise do VAR" da Série A masculina de 2026. O total de 380 jogos não é base para medir omissão: a CBF declara publicar só lances com revisão, e o número de jogos com revisão ainda não foi levantado.
 
 Página: https://igorsiqueirahub.github.io/observatorio-arbitragem/
 
